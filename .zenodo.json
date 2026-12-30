@@ -12,8 +12,8 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "We refute the quadratic-degree bound attributed to Milovanov for complete Poisson-commutative subalgebras of the symmetric algebra of a solvable Lie algebra. The free two-step nilpotent Lie algebra on five generators has dimension 15 and index 11, so completeness requires transcendence degree 13. Over a field of characteristic zero, the largest transcendence degrees attainable with generators of total degree at most one, two, and three are respectively 11, 12, and 13. The upper bound for quadratics allows inhomogeneous polynomials and arbitrary choices of generators. The key step concerns three vectors that depend linearly on an alternating form on a five-dimensional space. We prove that if their span is isotropic for every input form, then the vectors are dependent at every input. We give a complete family in which only one generator has degree three.",
-  "version": "1.0.0",
+  "description": "Over a field of characteristic zero, the largest transcendence degree of a Poisson-commutative subalgebra generated in degrees at most two in the symmetric algebra of the free two-step nilpotent Lie algebra on n generators is n(n-1)/2 + 2 for n at least three. Completeness requires n(n-1)/2 + ceil(n/2), so every n at least five refutes the quadratic bound attributed to Milovanov. A fourteen-dimensional central quotient of the five-generator algebra is also a counterexample, with maxima 10, 11 and 12 for generators of degrees at most one, two and three, respectively. The proof restricts linear maps of alternating forms to forms of rank two. We also bound the number of independent low-degree elements in complete families commuting for both the Lie-Poisson bracket and a frozen argument bracket. For nonzero singular frozen forms the low-degree problem reduces exactly to the single bracket in an odd number of generators. For regular frozen arguments the optimal generating degree is ceil(n/2). We describe the Poisson centralizers at this bound. This edition extends the five-generator calculation of the original release, retains its cubic two-form argument in an appendix and includes exact checks for alternating pencils.",
+  "version": "1.0.1",
   "publication_date": "2026-12-30",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -23,6 +23,8 @@
     "two-step nilpotent Lie algebras",
     "Milovanov conjecture",
     "Lie-Poisson bracket",
-    "Pfaffians"
+    "Pfaffians",
+    "argument shift",
+    "bi-involution"
   ]
 }

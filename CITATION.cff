@@ -1,6 +1,6 @@
 cff-version: "1.2.0"
 type: software
-message: "Please cite the accompanying preprint using the preferred citation below."
+message: "The preferred citation identifies the original five-generator result. This source also includes the general degree bounds and centralizer results."
 title: "Refutation of the Quadratic-Degree Bound for Complete Poisson-Commutative Subalgebras of Solvable Lie Algebras"
 authors:
   - family-names: "Peng"
@@ -10,7 +10,7 @@ authors:
   - family-names: "Wu"
     given-names: "Peiwei"
     orcid: "https://orcid.org/0009-0008-3096-1669"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-30"
 license: CC-BY-4.0
 repository-code: "https://github.com/zxcipo753/counterexample-quadratic-poisson-commutative-solvable-lie-algebra"
@@ -29,4 +29,5 @@ preferred-citation:
   date-published: "2026-12-30"
   version: "1.0.0"
   license: CC-BY-4.0
-  url: "https://github.com/zxcipo753/counterexample-quadratic-poisson-commutative-solvable-lie-algebra"
+  doi: "10.5281/zenodo.25791365"
+  url: "https://doi.org/10.5281/zenodo.25791365"

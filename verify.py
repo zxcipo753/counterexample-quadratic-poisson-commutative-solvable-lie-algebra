@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Exact checks for the free two-step Lie algebra on five generators.
+"""Exact checks for free two-step Lie algebras and alternating pencils.
 
 Run with Python 3.9 or newer, without optimization. The accompanying paper
 proves the universal statements. This program computes the coefficient
-identities, linear systems, and example checks described in the release.
+identities and linear systems in dimension five, the central quotient
+example and selected pencil constructions. It does not prove the degree
+bounds or classify centralizers.
 
 Only the Python standard library is used. All subscripts here start at zero.
 A polynomial is a sparse integer linear combination of sorted tuples of variable
@@ -1143,11 +1145,125 @@ def check_extensions(pairs):
           len(dimensions) + len(pairs), "pair cases, no independent third vector")
 
 
+def pfaffian(form, ids):
+    """Expand along the first row. The empty Pfaffian is one."""
+    if not ids:
+        return ONE
+    return total(parity(j + 1) * form[ids[0], ids[j]] *
+                 pfaffian(form, ids[1:j] + ids[j+1:])
+                 for j in range(1, len(ids)))
+
+
+def check_pencil_families():
+    """Finite symbolic checks with all skew entries independent."""
+    for n in (1, 3, 5, 7):
+        ids = tuple(range(n))
+        z = {pair: variable(i) for i, pair in enumerate(combinations(ids, 2))}
+        t = len(z)
+
+        def radical_on_prefix(form, length):
+            return [parity(i) * pfaffian(form, ids[:i] + ids[i+1:length])
+                    if i < length else Poly() for i in ids]
+
+        for r in range(n // 2 + 1):
+            s = n // 2 - r
+            p = [2*s] + [2*s + 2*i - 1 for i in range(1, r+1)]
+            q = [2*s + 2*i for i in range(1, r+1)]
+            a = dict.fromkeys(zip(p[1:], q), ONE)
+            pencil = combine(z, scale(variable(t), a))
+            u = radical_on_prefix(pencil, n)
+            assert not contract(u, pencil)
+            assert all(m.count(t) <= r for f in u for m in f)
+            flag = [radical_on_prefix(z, size) for size in range(1, 2*s+2, 2)]
+            assert [coefficient(f, t, r) for f in u] == flag[-1]
+            vectors = flag + [[coefficient(f, t, j) for f in u]
+                              for j in reversed(range(r))]
+            support = {(2*i, 2*i+1) for i in range(s)} | set(zip(p, q))
+            point = [int(pair in support) for pair in z]
+            assert len(vectors) == n // 2 + 1
+            for degree, v in enumerate(vectors):
+                assert {len(m) for f in v for m in f} == {degree}
+            assert rank(dict(enumerate(f.at(point) for f in v))
+                        for v in vectors) == len(vectors)
+            for v, w in combinations(vectors, 2):
+                assert not pairing(v, w, z) and not pairing(v, w, a)
+    print("Odd pencils: 10 rank cases through size 7, degrees, both brackets, full rank")
+
+
+def check_even_pencils():
+    """Check leading terms at every nonzero rank, then regular cyclic families."""
+    for n in (2, 4, 6, 8):
+        ids = tuple(range(n))
+        z = {pair: variable(i) for i, pair in enumerate(combinations(ids, 2))}
+        pf = pfaffian(z, ids)
+        c = {pair: -pf.partial(i) for i, pair in enumerate(z)}
+        for i, j in product(ids, repeat=2):
+            assert total(entry(z, i, h) * entry(c, h, j) for h in ids) == pf * int(i == j)
+        t = len(z)
+        for r in range(1, n // 2 + 1):
+            frozen = {(i, i+1): ONE for i in range(0, 2*r, 2)}
+            shifted = pfaffian(combine(z, scale(variable(t), frozen)), ids)
+            assert max(m.count(t) for m in shifted) == r
+            assert coefficient(shifted, t, r) == pfaffian(z, ids[2*r:])
+            # The columns used in C(Z+tA) A omit an active index.
+            for h, (i, j) in enumerate(z):
+                if i < 2*r:
+                    assert all(m.count(t) < r for m in shifted.partial(h))
+        a = {(i, i+1): ONE for i in range(0, n, 2)}
+        powers = [[ONE if i % 2 == 0 else Poly() for i in ids]]
+        for _ in range(1, n // 2):
+            image = [total(entry(z, i, j) * powers[-1][j] for j in ids) for i in ids]
+            powers.append([-parity(i) * image[i ^ 1] for i in ids])
+        for v, w in combinations(powers, 2):
+            assert not pairing(v, w, z) and not pairing(v, w, a)
+        point = [(1 + i // 2) * int((i, j) in a) for i, j in z]
+        assert rank(dict(enumerate(f.at(point) for f in v))
+                    for v in powers) == n // 2
+    print("Even pencils: 10 leading terms, skew adjugates and cyclic families through size 8")
+
+
+def check_central_quotient():
+    """The relation z12 + z34 = 0, and the mixed Pfaffian in the proof."""
+    free = [p for p in EDGES if p != (2, 3)]
+    z = {p: variable(i) for i, p in enumerate(free)}
+    z[2, 3] = -z[0, 1]
+    x = [variable(9 + i) for i in I]
+    r = radical(z)
+    family = [z[p] for p in free] + [
+        x[0], z[0, 2]*x[1] - z[0, 1]*x[2], total(x[i]*r[i] for i in I)]
+    assert [max(map(len, f)) for f in family] == [1]*10 + [2, 3]
+    jac = [[f.partial(i) for i in range(14)] for f in family]
+    assert len(jac) == 12
+    for u, v in combinations(jac, 2):
+        assert not pairing(u[9:], v[9:], z)
+    point = [int(p == (0, 1)) for p in free] + [0]*5
+    rows = [dict(enumerate(f.at(point) for f in row)) for row in jac]
+    assert all(rank(rows[:k]) == k for k in (10, 11, 12))
+    assert minors(*(row[9:] for row in jac[-3:]))[0, 2, 4].at(point) == 1
+
+    # In the complement with ordered basis p, q, a, c.
+    zeta = {p: variable(i) for i, p in enumerate(combinations(range(4), 2))}
+    qa = [zeta[1, 2], -zeta[0, 2], zeta[0, 1], Poly()]
+    qc = [zeta[1, 3], -zeta[0, 3], Poly(), zeta[0, 1]]
+    for i in (0, 1):
+        assert not pairing(basis(i)[:4], qa, zeta)
+        assert not pairing(basis(i)[:4], qc, zeta)
+    mixed = pairing(qa, qc, zeta)
+    assert mixed == zeta[0, 1] * pfaffian4(zeta, range(4))
+    assert coefficient(coefficient(mixed, 1, 1), 4, 1) == -zeta[0, 1]
+    corrected = [qc[0], qc[1], -variable(6), Poly()]
+    assert not pairing(qa, corrected, zeta)
+    print("Central quotient: 66 zero brackets, ranks 10, 11, 12, minor +1, mixed Pfaffian")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run without optimization to keep assertions enabled")
     check_radical_and_charts()
     check_family()
+    check_central_quotient()
+    check_pencil_families()
+    check_even_pencils()
     check_reduction()
     check_action()
     check_delta()
