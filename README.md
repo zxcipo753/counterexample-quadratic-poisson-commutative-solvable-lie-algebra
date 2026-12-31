@@ -1,10 +1,16 @@
 # Refutation of the Quadratic-Degree Bound for Complete Poisson-Commutative Subalgebras of Solvable Lie Algebras
 
 Qian Peng and Peiwei Wu  
-December 30, 2026 · [Release v1.0.0](https://github.com/zxcipo753/counterexample-quadratic-poisson-commutative-solvable-lie-algebra/releases/tag/v1.0.0) · [Original preprint](https://doi.org/10.5281/zenodo.25791365)  
+December 30, 2026 · [Zenodo concept](https://doi.org/10.5281/zenodo.25791364) · [Original five-generator preprint, v1.0.0](https://doi.org/10.5281/zenodo.25791365)  
 Corresponding author [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)
 
-The [expanded source](main.tex) (1.1.0) determines the maximum transcendence degree for quadratic generators on every $L_n$, gives a 14-dimensional counterexample, treats a second bracket and retains the five-generator exterior algebra proof in an appendix. The links above identify the original five-generator release.
+The [paper](main.pdf) determines the quadratic maximum on every $L_n$, gives a 14-dimensional counterexample and treats a second bracket. The appendix retains the five-generator proof by exterior algebra.
+
+## Formalization
+
+The mathematical results in [the source](main.tex) are unchanged from v1.0.1 to v1.0.2. The companion archive is `quadratic-poisson-lean4-e2e-v102.tar.gz` at the [Zenodo concept](https://doi.org/10.5281/zenodo.25791364).
+
+The Lean 4 development proves the twelve numbered results and the bound for families commuting with a fixed nonzero linear function, including sharpness in degree three. In seven passages the formal proofs take different routes, including mixed variations in Theorem 10 and first variations in Proposition 11. The archive's `SCOPE.md` maps the statements to their Lean declarations and identifies these passages. The finite checks in [verify.py](verify.py) run outside Lean.
 
 ## The quadratic obstruction
 
@@ -86,7 +92,7 @@ The program also checks additional identities, proposed triples, commuting pairs
 
 ## Citation and integrity
 
-[CITATION.cff](CITATION.cff) identifies the source version and pins the preferred article citation to the original five-generator preprint. The expanded results are described in [.zenodo.json](.zenodo.json). The paper and verifier are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[CITATION.cff](CITATION.cff) identifies the source version and uses the concept DOI for the article. The expanded results are described in [.zenodo.json](.zenodo.json). The paper and verifier are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 [SHA256SUMS.txt](SHA256SUMS.txt) covers the named source files (`main.tex`, `verify.py`, `README.md`, `CITATION.cff`) and the PDF when included in a release. It excludes itself and the repository metadata file `.zenodo.json`. Check the listed files from this directory with
 

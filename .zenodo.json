@@ -12,8 +12,8 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "Over a field of characteristic zero, the largest transcendence degree of a Poisson-commutative subalgebra generated in degrees at most two in the symmetric algebra of the free two-step nilpotent Lie algebra on n generators is n(n-1)/2 + 2 for n at least three. Completeness requires n(n-1)/2 + ceil(n/2), so every n at least five refutes the quadratic bound attributed to Milovanov. A fourteen-dimensional central quotient of the five-generator algebra is also a counterexample, with maxima 10, 11 and 12 for generators of degrees at most one, two and three, respectively. The proof restricts linear maps of alternating forms to forms of rank two. We also bound the number of independent low-degree elements in complete families commuting for both the Lie-Poisson bracket and a frozen argument bracket. For nonzero singular frozen forms the low-degree problem reduces exactly to the single bracket in an odd number of generators. For regular frozen arguments the optimal generating degree is ceil(n/2). We describe the Poisson centralizers at this bound. This edition extends the five-generator calculation of the original release, retains its cubic two-form argument in an appendix and includes exact checks for alternating pencils.",
-  "version": "1.0.1",
+  "description": "Over a field of characteristic zero, the largest transcendence degree of a Poisson-commutative subalgebra generated in degrees at most two in the symmetric algebra of the free two-step nilpotent Lie algebra on n generators is n(n-1)/2 + 2 for n at least three. Completeness requires n(n-1)/2 + ceil(n/2), so every n at least five refutes the quadratic bound attributed to Milovanov. A fourteen-dimensional central quotient of the five-generator algebra is also a counterexample, with maxima 10, 11 and 12 for generators of degrees at most one, two and three, respectively. The proof restricts linear maps of alternating forms to forms of rank two. We also bound the number of independent low-degree elements in complete families commuting for both the Lie-Poisson bracket and a frozen argument bracket. For nonzero singular frozen forms the low-degree problem reduces exactly to the single bracket in an odd number of generators. For regular frozen arguments the optimal generating degree is ceil(n/2). We describe the Poisson centralizers at this bound. This edition extends the five-generator calculation of the original release, retains its cubic two-form argument in an appendix and includes exact checks for alternating pencils. Lean 4 proves the twelve numbered results and the fixed-linear-function bound, with alternative arguments in seven passages and separate finite checks in verify.py outside Lean.",
+  "version": "1.0.2",
   "publication_date": "2026-12-30",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -26,5 +26,12 @@
     "Pfaffians",
     "argument shift",
     "bi-involution"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/counterexample-quadratic-poisson-commutative-solvable-lie-algebra",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
   ]
 }

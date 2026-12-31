@@ -1650,9 +1650,25 @@ trace-zero image. The resulting cubic columns have rank \(45\) and
 satisfy every coefficient equation above. Thus the calculation checks
 the linear isomorphism without imposing the square identity.
 
-\section*{Author contributions and AI disclosure}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+% Set link text in black on the cross-reference pass.
+\makeatletter
+\immediate\write\@auxout{\string\AddToHook{begindocument/end}{\string\hypersetup{allcolors=black}}}
+\makeatother
 
+\section*{Formalization}
+The \href{https://doi.org/10.5281/zenodo.25791364}{archived Lean~4 development}
+proves the twelve numbered results and the bound for families commuting
+with a fixed nonzero linear function, including sharpness in degree three.
+The file \texttt{SCOPE.md} identifies seven passages where the formal
+proof takes a different route. In particular, it uses mixed variations
+on the central hyperplane for Theorem~\ref{thm:quot} and first variations
+to reconstruct the tensor in Proposition~\ref{prop:lift}.
+The finite checks in \texttt{verify.py} are separate from the Lean proofs.
+
+\section*{Author contributions and AI disclosure}
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean~4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, Lean~4 formalization, and manuscript drafting.
+
+\AddToHook{env/thebibliography/begin}{\raggedright}
 \begin{thebibliography}{99}
 
 \bibitem{Korotkevich}
