@@ -5,11 +5,9 @@
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage{xcolor}
-\definecolor{linkink}{RGB}{24,43,63}
-\usepackage[hypertexnames=false,colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\usepackage[hypertexnames=false,hidelinks]{hyperref}
 \hypersetup{
-  pdftitle={Refutation of the Quadratic-Degree Bound for Complete Poisson-Commutative Subalgebras of Solvable Lie Algebras},
+  pdftitle={Two-step nilpotent counterexamples to Milovanov's conjecture on quadratic Poisson-commutative families},
   pdfauthor={Qian Peng and Peiwei Wu}
 }
 
@@ -31,70 +29,89 @@
 \newcommand{\pair}[2]{\langle #1,#2\rangle}
 \setlength{\emergencystretch}{1.5em}
 
-\title{Refutation of the Quadratic-Degree Bound\\
-for Complete Poisson-Commutative\\
-Subalgebras of Solvable Lie Algebras}
-\author{Qian Peng\thanks{Corresponding author. Email: \texttt{qianpeng@student.unimelb.edu.au}.}
-\and Peiwei Wu}
+\title{Two-step nilpotent counterexamples\\
+to Milovanov's conjecture on\\
+quadratic Poisson-commutative families}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.} \and Peiwei Wu}
 \date{December 30, 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Over any field of characteristic zero, the largest transcendence degree
-of a Poisson-commutative subalgebra generated in degrees at most two
-in the symmetric algebra of the free two-step nilpotent Lie algebra on
-\(n\ge3\) generators is \(\binom n2+2\).
-Completeness requires \(\binom n2+\lceil n/2\rceil\), so every \(n\ge5\)
-gives a counterexample to the quadratic bound attributed to Milovanov.
-A fourteen-dimensional central quotient of the five-generator algebra
-is also a counterexample. The proof restricts linear maps of an
-alternating form to forms of rank
-two. We also consider families commuting for both the Lie--Poisson
-bracket and a fixed frozen argument bracket. For a regular frozen
-argument the least generating degree for completeness is
-\(\lceil n/2\rceil\). The same holds for a frozen form of rank at
-least four and for a form of rank two when \(n\) is odd. In even
-dimension a frozen form of rank two gives exactly the single-bracket
-minimum on \(n-1\) generators. For even \(n\) and a regular frozen
-argument the Poisson centralizers at this
-degree bound are parametrized by lines in the generating space.
+\begin{abstract}
+For the free two-step nilpotent Lie algebra $L_n$ on $n\ge3$ generators over any field of characteristic zero, the maximum transcendence degree of a Poisson-commutative family of polynomials of degree at most two in $S(L_n)$ is $N+2$, where $N=\binom{n}{2}$. Completeness requires $N+b$, with $b=\lceil n/2\rceil$. Thus every $n\ge5$ refutes the quadratic bound attributed to Milovanov for solvable Lie algebras. For $L_5$ and a fourteen-dimensional central quotient the least generating degree for completeness is three.
+
+In coordinates $(x,Z)\in L_n^*=V^*\oplus\Lambda^2 V^*$ we fix $x$ and homogenize the $x$-gradients to obtain linear maps $Z\mapsto F(Z)\in V$ with mutually $Z$-orthogonal values. At a rank-two form $Z=a\wedge c$, first variation forces any two such values in $\operatorname{rad} Z$ to be dependent, and a bidegree argument in $a,c$ shows that the $F(Z)$ span at most a plane for every $Z$.
+
+For a regular frozen argument and $d\ge1$, a complete algebra in involution for the Lie--Poisson and frozen brackets contains at most $N+\min\{b,d\}$ algebraically independent polynomials of degree at most $d$. This bound is sharp for every $d$. Suppose now that $n$ is even. For a rank-two frozen form the least generating degree equals the single-bracket minimum on $L_{n-1}$. For a regular argument, lines in $V$ parametrize the Lie--Poisson centralizers of complete bi-involutive algebras generated in degrees at most $b$.
+\end{abstract}
 \end{abstract}
 
 \section*{The degree question}
 
-Let \(k\) be a field of characteristic zero. The Lie bracket of a
-finite-dimensional Lie algebra \(\mathfrak g\) extends by the product
-rule to the Lie--Poisson bracket on its symmetric algebra \(S(\mathfrak g)\).
-A subalgebra is \emph{Poisson-commutative} if all its elements commute
-for this bracket. It is \emph{complete} if in addition its transcendence
-degree over \(k\) equals
+On the dual of the free two-step nilpotent Lie algebra \(L_5\) the
+brackets are \(\{x_i,x_j\}=z_{ij}\) for \(1\le i<j\le5\), with all
+ten \(z_{ij}\) central. Adjoining \(x_1\) and
+\(g=z_{13}x_2-z_{12}x_3\) gives twelve independent polynomials.
+They commute since \(\{x_1,g\}=z_{13}z_{12}-z_{12}z_{13}=0\).
+The alternating form \(Z=(z_{ij})\) pairs the \(x\)-gradients of
+commuting functions to zero. Generically \(Z\) has rank four, so a
+maximal isotropic space has dimension three. We need three directions
+beyond the ten central coordinates for completeness. Can all thirteen
+polynomials have degree at most two?
+
+At \(Z_*\) with \(z_{12}=z_{34}=1\) and all other entries above
+the diagonal zero, the two gradients are \(e_1,-e_3\). The radical
+supplies \(e_5\), but \(x_5\) fails globally since
+\(\{x_1,x_5\}=z_{15}\). One might try to repair \(x_5\) just as we
+repaired \(x_3\): the quadratic \(q=z_{12}x_5-z_{15}x_2\) commutes with
+\(x_1\) and has gradient \(e_5\) at \(Z_*\), and its bracket with \(g\)
+vanishes on every rank-two form, yet along \(Z=\eps^{12}+t\eps^{35}\)
+that bracket is \(-t\), so the first variation already detects the
+obstruction. The signed maximal Pfaffians of \(Z\) give
+a radical vector \(R(Z)\) that moves with \(Z\) and equals \(e_5\)
+at \(Z_*\). The cubic \(h=x(R(Z))\) therefore completes the family.
+We shall see that degree three is necessary even if we replace
+all twelve polynomials.
+
+\begin{samepage}
+Throughout, \(k\) is a field of characteristic zero. For a
+finite-dimensional Lie algebra \(\mathfrak g\) over \(k\), the
+product rule extends its bracket to the Lie--Poisson bracket on
+\(S(\mathfrak g)\). A subalgebra is \emph{Poisson-commutative} if
+its elements commute pairwise. Such a subalgebra is \emph{complete}
+if its transcendence degree over \(k\) equals
 \[
  c(\mathfrak g)=\frac{\dim\mathfrak g+\ind\mathfrak g}{2},\qquad
  \ind\mathfrak g=\min_{\xi\in\mathfrak g^*}
  \dim\{u\in\mathfrak g:\xi([u,\mathfrak g])=0\}.
 \]
-Completeness requires no maximality under inclusion.
+Completeness requires no maximality under inclusion.\par
+\end{samepage}
 
-Does every solvable Lie algebra admit a complete Poisson-commutative
-subalgebra generated in degrees at most two? Korotkevich
-\cite[p.~1755, Conjecture~2]{Korotkevich} attributes the question for
-families of linear and quadratic polynomials to Milovanov. Ooms states
-the subalgebra formulation over an algebraically closed field of
-characteristic zero in \cite[preprint, \S 2.9, Conjecture~30]{Ooms2011}
-and \cite[preprint, \S 1.1]{Ooms2018}. He verifies it for nilpotent
-algebras of dimension at most seven and for several families of filiform
-algebras. Milovanov's integrability theorem \cite{Milovanov} concerns
-a broader class of functions. The restriction on polynomial degree is
-essential here.
+Without a degree restriction, Sadetov's theorem gives a complete
+polynomial family for every finite-dimensional Lie algebra over
+\(\mathbb C\), as recalled by Molev and Yakimova
+\cite[preprint, \S 1.1]{MY}.
+For solvable Lie algebras, Korotkevich
+\cite[p.~1755, Conjecture~2]{Korotkevich} attributes to Milovanov
+the conjecture that linear and quadratic polynomials suffice.
+Milovanov's own integrability theorem \cite{Milovanov} allows a broader
+class of functions. Ooms gives the subalgebra formulation over an
+algebraically closed field of characteristic zero in
+\cite[preprint, \S 2.9, Conjecture~30]{Ooms2011} and
+\cite[preprint, \S 1.1]{Ooms2018}. He verifies it for nilpotent
+algebras of dimension at most seven and for several families of
+filiform algebras.
 
-Give every vector in \(\mathfrak g\) degree one. For each integer \(d\ge1\) write
-\(m_d(\mathfrak g)\) for the largest transcendence degree of a
-Poisson-commutative subalgebra admitting generators of total degree at
-most \(d\). Generators may be inhomogeneous, redundant or infinite in
-number. Products have unrestricted degree. Since the bracket vanishes
-on the subalgebra, ordinary and Poisson algebra generation agree.
+With \(\mathfrak g\) in degree one, let \(m_d(\mathfrak g)\) denote
+the largest transcendence degree of a Poisson-commutative subalgebra
+generated in total degrees at most \(d\), for \(d\ge1\) an integer.
+We allow inhomogeneous, redundant and even infinite generating sets.
+Products may have arbitrary degree, and the vanishing of the bracket
+makes ordinary and Poisson generation equivalent.
+We call a family quadratic if each member has degree at most two.
 
 \begin{theorem}\label{thm:main}
 Let \(V\) have dimension \(n\ge1\) over \(k\), and let
@@ -115,30 +132,70 @@ In particular, a complete quadratic family exists exactly when
 and the first three maxima are \(11,12,13\), respectively.
 \end{theorem}
 
-Throughout, a quadratic family allows terms of degree at most two.
-The algebras \(L_n\) are solvable, so Theorem~\ref{thm:main} answers
-the degree question in the negative even over \(\mathbb C\).
-The obstruction grows with \(n\). Each alternating form \(Z\) on \(V\)
-admits an isotropic \(b\)-space, but vectors depending linearly on \(Z\)
-and isotropic for every \(Z\) span at most a plane at each fixed \(Z\).
-On writing
-\(Z=a\wedge c\) the two rows of pairings with \(a,c\) are proportional.
-Their bidegrees leave only two possibilities for the common row
-direction. This is the key to the bound in all dimensions.
-The obstruction persists after imposing a single central relation of
-rank four on \(L_5\). The resulting fourteen-dimensional algebra has
-\(m_1=10,\ m_2=11,\ m_3=12\), as shown in Theorem~\ref{thm:quot}.
+Since \(L_n\) is solvable, Theorem~\ref{thm:main} disproves the
+quadratic conjecture even over \(\mathbb C\). The deficit
+\(\lceil n/2\rceil-2\) for \(n\ge5\) is unbounded. On \(L_5\) it
+persists after imposing a central relation of rank four.
+The resulting fourteen-dimensional quotient
+has \(m_1=10,\ m_2=11,\ m_3=12\) (Theorem~\ref{thm:quot}).
 
-\paragraph{Two brackets.}
-Freezing the Lie--Poisson bracket at \(\xi\in L_n^*\) gives the constant
-bracket with value \(\xi([u,v])\) on linear functions \(u,v\).
-It depends only on \(A=\xi|_{\Lambda^2 V}\in\forms\), and \(\xi\)
-is regular exactly when \(A\) has maximal rank. We call a family
-\emph{bi-involutive} if it commutes for both brackets, and use the same
-completeness threshold \(N+b\). Lobzin \cite[p.~134]{Lobzin} proposes
-the quadratic bound for complete bi-involutive families on nilpotent
-Lie algebras. Theorem~\ref{thm:main} rules it out for every choice of
-frozen argument on \(L_n\) when \(n\ge5\).
+Every alternating form \(Z\) on \(V\) admits an isotropic space of
+dimension \(b\). The obstruction lies in how its basis varies with \(Z\).
+Once \(x\) is fixed, the \(x\)-gradients of quadratics are affine
+in \(Z\). A common homogenization turns them into linear maps
+\(F:\forms\to V\) without losing independence at a chosen point.
+On a simple form \(Z=a\wedge c\), isotropy says that the two rows
+of pairings with \(a\) and \(c\) have joint rank at most one.
+This test alone permits both rows to vanish identically while two
+of the maps pair to one at \(Z_*\). The missing information comes
+from the first variation of the pairing off the locus of simple forms.
+
+This variation limits the space of maps missed by both rows to
+dimension one. If at least three maps are independent, the separate
+degrees in \(a,c\) then force a common linear factor \(a(v)\) in
+the first row. The remaining maps on a complement of \(kv\) have so
+little freedom that a nonzero combination takes the form \(h(Z)v\), and
+cancelling \(h\) in the original isotropy identities recovers
+\(Z(v,F(Z))=0\) for every map and every form. Modulo \(kv\) the values
+at any given \(Z\) span at most a line (Proposition~\ref{prop:plane}).
+
+The cubic \(h\) on \(L_5^*\) also leads back to our quadratic \(g\).
+Shifting just the entry \(z_{45}\), that is, taking
+\(A=\eps^{45}=\eps^4\wedge\eps^5\) in the dual basis, gives
+\[
+ x(R(Z+tA))=h+t(z_{23}x_1-g),\qquad g=z_{13}x_2-z_{12}x_3 .
+\]
+The coefficient of \(t\) recovers \(g\) up to sign and a central
+multiple of \(x_1\). The same shift singles out a constant bracket
+whose only nonzero coordinate pairing, up to skewness, is
+\(\{x_4,x_5\}_A=1\). Neither \(x_1\) nor \(g\) involves \(x_4\) or
+\(x_5\), so \(x_1,g,h\) commute for this bracket as well.
+
+In general, freezing the Lie--Poisson bracket at \(\xi\in L_n^*\)
+gives the constant bracket with value \(\xi([u,v])\) on linear
+functions \(u,v\). It depends only on \(A=\xi|_{\Lambda^2 V}\in\forms\).
+We call \(A\) regular if it has maximal rank, equivalently if \(\xi\)
+is regular. A family is \emph{bi-involutive} if its members commute
+pairwise for both brackets. On any fixed odd-dimensional subspace,
+pairing the coefficients of the shifted Pfaffian vector with \(x\)
+gives a bi-involutive family. Completeness still means transcendence
+degree \(N+b\).
+
+Lobzin \cite[p.~134]{Lobzin} formulates the analogous quadratic
+conjecture for complete bi-involutive families on nilpotent Lie algebras
+and anticipates counterexamples in dimension seven. For \(n\ge5\),
+Theorem~\ref{thm:main} rules this out on \(L_n\) for every frozen argument.
+
+Our complete family on \(L_5^*\) still contains twelve independent
+polynomials of degree at most two. The number of independent
+low-degree elements can depend on the algebra. For instance, raising
+the members of a homogeneous complete bi-involutive family to their
+\((d+1)\)-st powers preserves transcendence degree, yet the resulting
+algebra contains only constants in degrees at most \(d\). For fixed
+\(A\) we therefore maximize the length of an algebraically independent
+list in these degrees over all complete bi-involutive algebras.
+The first \(d\) for which this length reaches \(N+b\) is the least
+generating degree for completeness.
 
 \begin{theorem}\label{thm:bi}
 For each \(A\in\forms\) there is a complete bi-involutive family on
@@ -166,69 +223,74 @@ For even \(n\) and \(\rank A=2\), it equals the least generating
 degree for completeness on \(L_{n-1}\) with the single bracket.
 \end{theorem}
 
-We construct the families by shifting a Pfaffian invariant on
-an odd-dimensional space and adjoining a family on the stabilizer.
-This is the construction of Lobzin \cite[\S 3, Theorem~2]{Lobzin2025}
-in the present setting. See also \cite{Lobzin2026} for a different
-reduction for two brackets. For odd \(n\) and regular \(A\) the degree
-bound also follows from maximality of the shift algebra
-\cite[Theorem~3.2]{PY}, as explained in Section~\ref{sec:rigidity}.
-We give direct proofs over \(k\). The odd singular case requires
-control of polynomial coefficients after projecting off \(\rad A\).
-For even \(n\), the generic pencil has radical planes at the roots
-of a Pfaffian. Factoring a rank-one matrix on the Pfaffian hypersurface
-bounds the number of independent evaluations at these roots. When
-\(A\) is singular, the leading coefficient of the Pfaffian controls
-how many evaluations can already be independent in low degree.
-At most one direction then survives modulo \(\rad A\) for \(d\le s+1\).
-This permits a restriction to an odd-dimensional space without
-increasing degrees.
+For \(A=\eps^{45}\) on five generators we have \(s=1\), so
+\eqref{eq:filtered} allows twelve independent polynomials even in
+degree one. Here \eqref{eq:smaller} gives the sharper value
+\(10+m_1(L_3)-3=11\). The ten central coordinates followed by
+\(x_1,g,h\) attain all three maxima even when we require commutation
+for both brackets.
 
-Sections~\ref{sec:reduction}--\ref{sec:attain} prove
-Theorem~\ref{thm:main} and construct the families in Theorem~\ref{thm:bi}.
-Sections~\ref{sec:odd} and~\ref{sec:even} prove the degree bounds
-inside complete bi-involutive algebras. The unrestricted single-bracket
-values \(m_d(L_n)\) for \(3\le d<b\) are not determined here. In
-Section~\ref{sec:rigidity} we identify the centralizers at the
-regular degree bound. In even dimension they are parametrized by
-lines in \(V\). Section~\ref{sec:quot} returns to the single bracket
-to treat the central quotient.
-Appendix~\ref{sec:cubic} gives a second proof of the
-five-generator obstruction through a classification of cubic two-forms.
+The construction combines the shift of a Pfaffian invariant in odd
+dimension with a family on the stabilizer, as in Lobzin
+\cite[\S 3, Theorem~2]{Lobzin2025}. For a different reduction for two
+brackets see \cite{Lobzin2026}. In odd dimension with \(A\) regular,
+maximality of the shift algebra over an algebraically closed field
+\cite[Theorem~3.2]{PY} also gives the degree bound.
+
+Our direct argument over \(k\) treats singular \(A\) as well.
+In odd dimension the coefficients of the moving radical vector
+control the gradients modulo \(\rad A\). In even dimension the
+generic form \(Z+tA\) is invertible, and we recover a common
+direction on the hypersurface \(\Pf(Z+tA)=0\) by differentiating
+the adjugate identity. For nonzero singular frozen forms \(A\) in even dimension, the leading
+coefficient of this Pfaffian imposes a further restriction on the degrees.
+The reduction to a single bracket in \eqref{eq:smaller} leaves open
+the general determination of \(m_d(L_n)\) for \(3\le d<b\).
+
+For regular \(A\) the same argument identifies the Lie--Poisson
+centralizer of a complete bi-involutive algebra. In odd dimension
+it is generated by the central coordinates and the coefficients of
+\(x(R(Z+tA))\). In even dimension the centralizers of algebras
+generated in degrees at most \(b\) are parametrized by lines in \(V\)
+(Proposition~\ref{prop:rigidity}).
+Appendix~\ref{sec:cubic} returns to \(L_5\) and gives an independent
+proof of the quadratic obstruction by classifying cubic two-forms.
 
 \section{From polynomial generators to isotropic vectors}\label{sec:reduction}
 
-Since the bracket of \(L_n\) has central values, Jacobi holds and
-\(L_n\) is nilpotent of class at most two.
-This is the free Lie algebra of class at most two on \(V\). Indeed a
-linear map from \(V\) to any Lie algebra of class at most two extends
-uniquely by sending \(u\wedge v\) to the bracket of the images.
+The central coordinates play two roles. They contribute independent
+functions to every family we construct, and their values specify the
+alternating form that pairs the remaining gradients. In \(L_n\) all
+brackets are central, so Jacobi holds and the nilpotency class is at
+most two. Freeness follows because a linear map on \(V\) into any Lie
+algebra of class at most two extends uniquely by sending \(u\wedge v\)
+to the bracket of the images of \(u,v\).
 
-Choose a basis \(e_1,\ldots,e_n\) with dual basis \(\eps^1,\ldots,\eps^n\).
-Write \(\eps^{ij}=\eps^i\wedge\eps^j\) and use insertion in the first
-slot of a form. At \((x,Z)\in L_n^*=V^*\oplus\forms\) the coordinates are
-\(x_i=x(e_i)\), \(z_{ij}=Z(e_i,e_j)\) for \(i<j\). Use \(z_{ji}=-z_{ij}\)
-and \(z_{ii}=0\). The \(N\) coordinates \(z_{ij}\) are central for both
-brackets. With \(\partial_x f=\sum_i f_{x_i}e_i\) the product rule gives
+Relative to a basis \(e_1,\ldots,e_n\) of \(V\) with dual basis
+\(\eps^1,\ldots,\eps^n\), a point \((x,Z)\in V^*\oplus\forms=L_n^*\)
+has coordinates \(x_i=x(e_i)\) and \(z_{ij}=Z(e_i,e_j)\) for \(i<j\).
+We use \(z_{ji}=-z_{ij}\), \(z_{ii}=0\), and
+\(\eps^{ij}=\eps^i\wedge\eps^j\), with insertion in the first slot.
+Since the \(z_{ij}\) are central for both brackets, the product rule
+involves only the gradients \(\partial_x f=\sum_i f_{x_i}e_i\). It gives
 \begin{equation}\label{eq:bracket}
  \{f,g\}=Z(\partial_x f,\partial_x g),\qquad
  \{f,g\}_A=A(\partial_x f,\partial_x g).
 \end{equation}
 The stabilizer of \((x,Z)\) is \(\rad Z\oplus\Lambda^2 V\), where
-\(\rad Z=\{u:Z(u,-)=0\}\). Splitting off planes on which \(Z\) is
-nondegenerate gives its paired normal form, a sum of wedges of disjoint
-pairs of basis covectors. Hence the maximum rank is \(2\lfloor n/2\rfloor\),
-giving the index and completeness threshold in Theorem~\ref{thm:main}.
-At maximum rank any isotropic subspace has dimension at most \(b\).
-Indeed its image modulo the radical lies in its own orthogonal complement
-in a symplectic space, so has at most half the dimension of that space.
-Equality in the bound \(b\) requires that the subspace contain the radical.
+\(\rad Z=\{u:Z(u,-)=0\}\). Splitting off nondegenerate planes puts
+\(Z\) in paired normal form, a sum of wedges of disjoint pairs of
+basis covectors. Its maximum rank \(2\lfloor n/2\rfloor\) gives the
+index and the completeness threshold in Theorem~\ref{thm:main}.
+At this rank an isotropic space has dimension at most \(b\), since
+its image in the symplectic quotient by \(\rad Z\) has at most half
+the dimension of that quotient. Equality requires the space to contain
+\(\rad Z\).
 
-We work generically, meaning on a nonempty polynomial open set.
-Since \(k\) is infinite, any finite list of nonzero polynomials is
-simultaneously nonzero somewhere, by applying the one-variable root
-bound successively to their product. In particular an identity on such
-an open set holds everywhere for polynomials.
+A property holds generically if it holds on a nonempty Zariski open
+set. Since \(k\) is infinite, a finite product of nonzero polynomials
+is nonzero somewhere over \(k\), and polynomial identities on such
+an open set hold everywhere.
 
 \begin{lemma}\label{lem:jac}
 Let \(K=k(t_1,\ldots,t_n)\) be a rational function field. Elements
@@ -237,83 +299,142 @@ when their Jacobian rows in the coordinates \(t_j\) are independent
 over \(K\).
 \end{lemma}
 \begin{proof}
-For a dependent list, take a nonzero relation of least total degree.
-Some partial derivative of the relation polynomial is nonzero in
-characteristic zero. Its value on the list is nonzero by minimality.
-Differentiating the relation thus gives a nontrivial row dependence.
+A nonzero relation of least total degree has some nonzero partial
+derivative in characteristic zero. By minimality this derivative
+remains nonzero on the list, so differentiating the relation gives a
+nontrivial dependence among the rows.
 
-For the converse, extend an independent list by adjoining coordinates
-as long as independence persists. Every remaining coordinate is algebraic
-over the rational function field in this enlarged list. On that field
-differentiate with respect to \(f_i\), keeping the other members fixed.
-A derivation \(d\) extends across each simple algebraic adjunction of a
-root \(u\) of a minimal polynomial \(P\) by setting
+Conversely, an independent list extends to a transcendence basis by
+adjoining some of the coordinates. On the field generated by this
+basis, differentiation with respect to \(f_i\) extends to a derivation
+\(D_i\) of \(K\) by separability. In fact, at each algebraic adjunction
+of a root \(u\) with minimal polynomial \(P\), the prescription
 \[
- d(u)=-\frac{(dP)(u)}{P'(u)},
+ D_i(u)=-\frac{(D_i P)(u)}{P'(u)}
 \]
-where \(dP\) differentiates the coefficients. Irreducibility and
-characteristic zero give \(P'(u)\ne0\). The prescription kills the
-defining relation, so it descends to the quotient and extends to fractions.
-Adjoining the remaining coordinates in turn gives a derivation of \(K\).
-Multiplying any relation among the Jacobian rows by the column
-\((d(t_j))_j\) now extracts its \(i\)-th coefficient by the chain rule.
-Each coefficient is zero.
+kills the defining relation, with \(D_i P\) acting on coefficients
+and \(P'(u)\ne0\). It therefore defines the extension on the quotient
+and its fraction field. By the chain rule, multiplying a relation
+among the Jacobian rows by the column \((D_i(t_j))_j\) extracts its
+\(i\)-th coefficient, which must vanish.
 \end{proof}
 
-Take \(K=k(x_i,z_{ij})\). The bracket formulas extend to \(K\) by the
-quotient rule. For a commuting algebra \(B\), the \(K\)-rank of the
-Jacobian rows of any generating set is \(\trdeg_k B\). Indeed the chain
-rule puts the row of every element of \(\operatorname{Frac} B\) in
-their span, since each rational expression uses finitely many generators.
-Apply Lemma~\ref{lem:jac} to a transcendence basis and to any linearly independent
-selection of rows. Projecting onto the \(x\)-columns loses at most
-\(N\) dimensions. By \eqref{eq:bracket} the projected span is isotropic
-for \(Z\), whence \(\trdeg_k B\le N+b\). For a complete bi-involutive
-algebra this span has dimension \(b\) and is isotropic for both \(Z\)
-and \(A\).
+Over \(K=k(x,Z)\) both formulas in \eqref{eq:bracket} extend by the
+quotient rule. For a Poisson-commutative algebra \(B\), let \(H\)
+be the \(K\)-span of the \(x\)-gradients of any generating set.
+The full Jacobian rows span the differentials of \(\operatorname{Frac}B\)
+by the chain rule, even for an infinite generating set, since each
+rational expression uses only finitely many generators.
+Lemma~\ref{lem:jac} identifies their rank with \(\trdeg_k B\).
+Discarding the \(N\) central columns costs at most \(N\) dimensions,
+and \(H\) is \(Z\)-isotropic by \eqref{eq:bracket}. Hence
+\begin{equation}\label{eq:projection}
+ \trdeg_k B-N\ \le\ \dim_K H\ \le\ b .
+\end{equation}
+For a complete bi-involutive algebra, \(H\) has dimension \(b\) and
+is isotropic for both \(Z\) and \(A\).
 
-Affine-linear generators have constant \(x\)-gradients, isotropic for
-every \(Z\). Any independent pair can be paired to one by some form,
-so these gradients span at most a line. Adjoining \(x_1\) to the central
-coordinates proves \(m_1(L_n)=N+1\).
+Affine-linear generators have constant \(x\)-gradients. Any two
+independent vectors pair to one under some alternating form, so these
+gradients span at most a line. The central coordinates together with
+\(x_1\) therefore attain \(m_1(L_n)=N+1\).
 
-\paragraph{A common homogenization.}
-If \(\trdeg_k B>N+2\) and the generators are quadratic, three of their
-\(x\)-gradients are independent at some \((x_0,Z_0)\) with \(Z_0\ne0\).
-Here \(b\ge3\), and we may require maximal rank of \(Z_0\) by the open
-set argument. Fix \(x=x_0\). The gradients become \(a_i+F_i(Z)\)
-with \(F_i:\forms\to V\) linear. Evaluating the bracket at \(tZ\)
-and cancelling \(t\) gives
+For quadratic generators the gradients are affine-linear, and
+discarding their constant terms can cost us a direction. In the
+opening example we would lose the gradient of \(x_1\) altogether.
+A common homogenization avoids this loss. Suppose that \(B\) has
+quadratic generators and \(\trdeg_k B>N+2\). By \eqref{eq:projection}
+three gradients are independent at some \((x_0,Z_0)\), where we may
+require \(Z_0\) to have maximal rank. In particular \(b\ge3\) and \(Z_0\ne0\).
+At \(x=x_0\) the gradients have the form \(a_i+F_i(Z)\), with
+\(F_i:\forms\to V\) linear. Evaluating the bracket at \(tZ\) and
+cancelling \(t\) gives
 \[
  Z(a_i+tF_i(Z),a_j+tF_j(Z))=0 .
 \]
-Choose a single linear functional \(\ell\) with \(\ell(Z_0)=1\).
-Homogenizing the identity, or comparing its three coefficients, gives
+All three coefficients vanish, including the sum of the two mixed
+terms. We may therefore multiply every \(a_i\) by the same linear
+functional \(\ell(Z)\), normalized by \(\ell(Z_0)=1\), to obtain
 \begin{equation}\label{eq:triple}
  G_i(Z)=\ell(Z)a_i+F_i(Z),\qquad Z(G_i(Z),G_j(Z))=0.
 \end{equation}
-The mixed terms cancel together, and independence at \(Z_0\) is
-preserved.
+These linear maps retain the three independent values at \(Z_0\).
 
-\paragraph{Extending a family for one bracket.}
-For any \(d\ge1\), \(m_d(L_n)-N\) is the largest number of vectors
-\(G_i(Z)\) of degree at most \(d-1\) that are independent over \(k(Z)\)
-and satisfy \(Z(G_i(Z),G_j(Z))=0\). In one direction fix \(x=x_0\)
-as above in a maximal independent selection of projected rows, with
-no need to homogenize. In the other, adjoin the \(x(G_i(Z))\) to the
-central coordinates and use the identity block of the Jacobian.
-Moreover these polynomials lie in a complete commuting family.
-Extend the isotropic subspace over \(k(Z)\) to one of dimension \(b\)
-by including the radical and extending to a Lagrangian in the quotient.
-Clear denominators in the additional basis vectors and pair them with
-\(x\). Only the additional polynomials may require higher degrees.
+Specialization alone gives a useful description in every degree.
+For \(d\ge1\), the difference \(M_d(n)=m_d(L_n)-N\) is the
+greatest number of polynomial vectors \(G_i(Z)\) of degree
+at most \(d-1\) that are independent over \(k(Z)\) and pairwise
+orthogonal for \(Z\). For an algebra attaining \(m_d(L_n)\), the
+\(x\)-gradients of generators of degree at most \(d\) have a nonzero
+minor of order \(M_d(n)\) by \eqref{eq:projection}. Specializing
+\(x\) so that the minor remains nonzero gives polynomial vectors
+with the required degrees and pairings. Conversely, the functions
+\(x(G_i(Z))\) commute by \eqref{eq:bracket} and have \(x\)-gradients
+\(G_i(Z)\). Adjoining the \(N\) central coordinates therefore gives
+an algebraically independent family by Lemma~\ref{lem:jac}.
 
-\section{Restriction to forms of rank two}\label{sec:ranktwo}
+The advantage of this realization is that we can complete the family
+without changing its low-degree members. Over \(k(Z)\) we enlarge
+the isotropic span of the \(G_i\) to dimension \(b\) by adjoining
+the missing radical directions and completing to a Lagrangian in the
+symplectic quotient. Only the additional vectors need their
+denominators cleared before we pair them with \(x\).
 
-Call a space \(\mathcal F\) of linear maps \(\forms\to V\)
+\section{Isotropy and first variations at rank two}\label{sec:ranktwo}
+
+We call a space \(\mathcal F\) of linear maps \(\forms\to V\)
 \emph{isotropic} if \(Z(F(Z),G(Z))=0\) for all \(F,G\in\mathcal F\)
-and all \(Z\). We first isolate the maps invisible to the two
-covectors defining a simple form.
+and all \(Z\). The example of \(x_1\) suggests looking first at
+families that also commute with a fixed \(x(v)\), \(v\ne0\).
+In terms of the maps this means \(Z(v,F(Z))=0\).
+
+For a splitting \(V=kv\oplus U\), let \(\theta(v)=1\),
+\(\theta|_U=0\), and extend covectors on \(U\) by zero on \(v\).
+Linearity gives
+\begin{equation}\label{eq:split}
+ \begin{aligned}
+ Z&=\theta\wedge\eta+\zeta,
+      &&\eta\in U^*,\quad \zeta\in\Lambda^2U^*,\\
+ F(Z)&=h_F(Z)v+P_F\eta+Q_F\zeta,
+      &&P_F:U^*\to U,\quad Q_F:\Lambda^2U^*\to U .
+ \end{aligned}
+\end{equation}
+The condition \(\eta(P_F\eta+Q_F\zeta)=0\) for all \(\eta,\zeta\)
+forces \(P_F\) to be skew and \(Q_F=0\). Isotropy now reduces to
+\[
+ \zeta(P_F\eta,P_G\eta)=0\qquad\text{for all }\eta,\zeta .
+\]
+At fixed \(\eta\) the projected values span at most a line, so all
+values at \(Z\) span at most a plane. In fact the maps \(P_F\) themselves
+span at most a line. If some \(P_F\ne0\), skewness
+gives it rank at least two, so the linear entries of \(P_F\eta\)
+have no common factor. Pointwise dependence makes \(P_G\eta\)
+a rational multiple of \(P_F\eta\). The reduced denominator divides
+every entry, so the multiplier is polynomial and by degree constant.
+
+A quadratic family need contain no noncentral linear function.
+To recover \(v\) from isotropy when \(\dim\mathcal F\ge3\), we shall
+use simple forms \(a\wedge c\). Although they span \(\forms\), a
+cubic pairing can vanish on all of them without vanishing identically.
+On five generators this happens for the maps
+\[
+ G_j(Z)=z_{12}e_j+z_{2j}e_1-z_{1j}e_2,\qquad j=3,4,5.
+\]
+For \(Z=a\wedge c\), substitution of \(z_{ij}=a_i c_j-a_j c_i\)
+gives \(a(G_j(Z))=c(G_j(Z))=0\), so all three values lie in the
+radical. Yet at \(Z_*=\eps^{12}+\eps^{34}\) the three values are
+\(e_3,e_4,e_5\), and the first two pair to one. In general
+\[
+ Z(G_3(Z),G_4(Z))
+ =z_{12}(z_{12}z_{34}-z_{13}z_{24}+z_{14}z_{23}).
+\]
+Along \(Z=\eps^{12}+t\eps^{34}\) this pairing equals \(t\), so its
+first derivative at \(\eps^{12}\) already detects the failure of
+isotropy.
+
+We call a map \emph{invisible} if its value at every simple form
+lies in the radical of that form. The example shows why the next
+lemma needs isotropy for all forms.
 
 \begin{lemma}\label{lem:invisible}
 In an isotropic space, the maps \(F\) for which
@@ -321,28 +442,27 @@ In an isotropic space, the maps \(F\) for which
 form a subspace of dimension at most one.
 \end{lemma}
 \begin{proof}
-For any \(F,G\in\mathcal F\) and any \(Z\) at which both values are
-radical, the coefficient of \(t\) in the isotropy identity at \(Z+tY\) is
+At a form \(Z\) with \(F(Z),G(Z)\in\rad Z\), the terms from
+differentiating \(F\) and \(G\) both vanish. For every alternating
+form \(Y\), isotropy therefore gives
 \begin{equation}\label{eq:derivative}
- Y(F(Z),G(Z))+Z(F(Y),G(Z))+Z(F(Z),G(Y))=Y(F(Z),G(Z)).
+ 0=[t]\,(Z+tY)\bigl(F(Z+tY),G(Z+tY)\bigr)=Y(F(Z),G(Z)).
 \end{equation}
-It vanishes for every \(Y\), so the two values are dependent.
+Since \(Y\) is arbitrary, \(F(Z)\wedge G(Z)=0\).
 
-Suppose now that \(F\ne0\) and \(G\) both have the stated property.
-The vector \(f=F(a\wedge c)\) is nonzero as a polynomial since simple
-forms span \(\forms\). Its entries, of bidegree \((1,1)\) in \(a,c\),
-have no nonconstant common factor. Indeed their greatest common
-divisor is bihomogeneous and invariant up to a scalar under interchange
-of \(a,c\). A nonconstant one would have bidegree \((1,1)\), making
-\(f\) a scalar polynomial times a fixed nonzero vector \(v\).
-This contradicts the identity \(a(f)=0\). Here and below factors of a
-bihomogeneous polynomial are bihomogeneous, by comparing the lowest
-and highest degrees in each group of variables.
+For invisible maps \(F,G\) with \(F\ne0\), this dependence holds on
+every simple form. To see why the factor of proportionality is constant,
+we regard \(f=F(a\wedge c)\) as a polynomial vector of bidegree
+\((1,1)\). Since simple forms span, \(f\ne0\). Its greatest common divisor
+is bihomogeneous, as one sees by comparing the lowest and highest
+degrees of factors in each group of variables. Interchanging \(a,c\)
+negates \(f\), so the two degrees of the divisor coincide. A
+nonconstant divisor of bidegree \((1,1)\) would leave a fixed nonzero
+vector annihilated by every \(a\), since \(a(f)=0\).
 
-By \eqref{eq:derivative}, \(G(a\wedge c)\) is a rational multiple of
-\(f\). In reduced form the denominator divides every entry of \(f\)
-in the polynomial ring \(k[a,c]\), so is a unit. Bidegrees force the
-multiplier to be constant. Since simple forms span, \(G\in kF\).
+Consequently \(f\) is primitive in \(k[a,c]\). As for \(P_F\eta\)
+above, the rational multiplier taking \(f\) to \(G(a\wedge c)\)
+is polynomial, hence constant by bidegree. Spanning gives \(G\in kF\).
 \end{proof}
 
 \begin{proposition}\label{prop:plane}
@@ -355,102 +475,96 @@ In a splitting \(V=kv\oplus U\) all the projections of the maps to
 with \(P:U^*\to U\) skew.
 \end{proposition}
 \begin{proof}
-Take a basis \(F_1,\ldots,F_q\) of \(\mathcal F\) with \(q\ge3\).
-For \(Z=a\wedge c\) form the polynomial rows
+Only the case \(\dim\mathcal F=q\ge3\) requires proof. For a basis
+\(F_1,\ldots,F_q\) the direction we seek will come from a common
+linear factor in the first of the two rows
 \[
- u=(a(F_i(Z)))_i,\qquad w=(c(F_i(Z)))_i .
+ u=(a(F_i(a\wedge c)))_i,\qquad w=(c(F_i(a\wedge c)))_i .
 \]
-They have bidegrees \((2,1)\) and \((1,2)\), and all \(2\times2\)
-minors of the two-row matrix vanish by isotropy. If \(u=0\), interchange of \(a,c\) gives
-\(w=0\), contrary to Lemma~\ref{lem:invisible}. Divide \(u\) by the
-greatest common divisor of its entries to write
+Their \(2\times2\) minors vanish by isotropy. Interchanging \(a,c\)
+sends \(u\) to \(-w\), so the vanishing of either row would make all
+the maps invisible, contrary to Lemma~\ref{lem:invisible}.
+Removing the greatest common divisor of the entries of \(u\) gives
+a primitive polynomial row \(h\) with
 \[
- u=p\,h,\qquad w=q_0\,h
+ u=p\,h,\qquad w=p'\,h .
 \]
-with \(h\) a polynomial row having coprime entries. The same denominator
-argument as in the lemma gives \(q_0\in k[a,c]\). Interchanging \(a,c\)
-takes \(u\) to \(-w\), so the primitive row \(h\) is unchanged up to
-a nonzero scalar. Its two degrees are therefore equal, both at most one.
-If it were constant, the \(q-1\) independent combinations annihilated
-by this row would contradict Lemma~\ref{lem:invisible}. Thus its
-bidegree is \((1,1)\), and \(p=a(v)\) for a fixed \(v\ne0\). In particular
+Primitivity puts \(p'\) in \(k[a,c]\) and makes \(h\) unique up to
+a nonzero scalar. The interchange therefore preserves \(h\) up to
+scale. Its degrees in \(a,c\) must coincide, whereas \(u,w\) have
+bidegrees \((2,1),(1,2)\). This leaves only \((0,0)\) and \((1,1)\)
+for \(h\). A constant row would annihilate \(q-1\) independent
+combinations of the maps, all invisible, again contradicting the
+lemma. The remaining bidegree \((1,1)\) forces \(p=a(v)\) for a
+fixed \(v\ne0\). In particular
 \begin{equation}\label{eq:row}
  a(v)=0\quad\Longrightarrow\quad a(F(a\wedge c))=0
  \qquad(F\in\mathcal F).
 \end{equation}
 
-Write \(V=kv\oplus U\), let \(\theta(v)=1\), \(\theta|_U=0\), and
-extend covectors on \(U\) to kill \(v\). Decompose
-\begin{equation}\label{eq:split}
- \begin{aligned}
- Z&=\theta\wedge\eta+\zeta,
-       &&\eta\in U^*,\quad \zeta\in\Lambda^2U^*,\\
- F(Z)&=h_F(Z)v+P_F\eta+Q_F\zeta,
-       &&P_F:U^*\to U,\quad Q_F:\Lambda^2U^*\to U .
- \end{aligned}
-\end{equation}
-Taking \(a=\eta,\ c=-\theta\) in \eqref{eq:row} gives
-\(\eta(P_F\eta)=0\), so \(P_F\) is skew. Taking \(a,c\in U^*\)
-in both orders shows that \(Q_F(a\wedge c)\) lies in the radical
-on \(U\). At \(\eta=0\) the \(Q_F\) form an isotropic space on \(U\).
-Lemma~\ref{lem:invisible} gives \(\dim\{Q_F\}\le1\).
+We have found \(v\) on the simple forms. To obtain orthogonality
+for every \(Z\), we show that some nonzero member of \(\mathcal F\)
+takes all its values in \(kv\). In the splitting \eqref{eq:split},
+the choice \(a=\eta,\ c=-\theta\) in \eqref{eq:row} gives
+\(\eta(P_F\eta)=0\), so \(P_F\) is skew. For \(a,c\in U^*\),
+applying \eqref{eq:row} in both orders puts \(Q_F(a\wedge c)\) in
+the radical on \(U\). At \(\eta=0\) isotropy descends to the space
+of the \(Q_F\), so Lemma~\ref{lem:invisible} bounds its dimension
+by one.
 
-On the subspace \(Q_F=0\), of dimension at least two, isotropy reduces to
-\[
- \zeta(P_F\eta,P_G\eta)=0\qquad\text{for all }\eta,\zeta.
-\]
-Hence the \(P_F\eta\) are pointwise dependent and the maps \(P_F\)
-span at most a line. Indeed, choose a nonzero \(P_F\) if there is one.
-Its rank is at least two by skewness. Its entries on the variable
-\(\eta\) are linear forms with no common factor, so the same
-denominator argument gives \(P_G\in kP_F\).
-
-Thus some nonzero member of \(\mathcal F\) has the form \(h_F(Z)v\).
-Cancelling \(h_F\) in its pairings gives \(Z(v,G(Z))=0\) for every
-\(G\in\mathcal F\). By \eqref{eq:split} this says
-\(\eta(Q_G\zeta)=0\) for all \(\eta,\zeta\), so every \(Q_G=0\).
-The preceding argument now applies to the whole space. Restoring the
-\(kv\) components gives the asserted bound, which is automatic when
-\(\dim\mathcal F\le2\).
+The kernel of \(F\mapsto Q_F\) therefore has dimension at least two.
+On this kernel skewness gives \(Z(v,F(Z))=0\), and the fixed-direction
+argument above shows that the \(P_F\) span at most a line. Some
+nonzero \(F\) consequently has the form \(h_F(Z)v\). In its pairings
+with the whole space we can cancel \(h_F\), obtaining
+\(Z(v,G(Z))=0\) for every \(G\in\mathcal F\) and every \(Z\).
+The same fixed-direction argument on \(\mathcal F\) gives the
+asserted structure and the bound on its values.
 \end{proof}
 
-Applied to the span of the maps in \eqref{eq:triple}, the proposition
-proves \(m_2(L_n)\le N+2\). There can be many more than two independent maps.
-For example, one can take all maps \(Z\mapsto h(Z)v\) with \(h\)
-linear, together with \(Z\mapsto P\eta\) for a fixed skew \(P\).
+The space of maps can itself have arbitrarily large dimension as
+\(n\) grows. For instance, all maps \(Z\mapsto h(Z)v\) with \(h\)
+linear, together with \(Z\mapsto P\eta\) for a fixed skew \(P\),
+span an isotropic space. What rules out \eqref{eq:triple} is the
+independence of three \emph{values} at \(Z_0\). Hence
+\(m_2(L_n)\le N+2\).
 
 \section{Sharp families and alternating pencils}\label{sec:attain}
 
-On an odd-dimensional space \(W\) of dimension \(2m+1\), choose a
-volume form \(\Omega_W\). For a two-form \(X\) on \(W\) define the
-Pfaffian vector by
+To attain the bounds we need isotropic vectors whose degrees increase
+one at a time. On an odd-dimensional space the radical supplies one
+such vector, and nesting the spaces makes the vectors orthogonal.
+For a space \(W\) of dimension \(2m+1\) with volume form \(\Omega_W\),
+the Pfaffian vector of a two-form \(X\) is defined by
 \begin{equation}\label{eq:R}
  \iota_{R_W(X)}\Omega_W=X^{\wedge m}/m! .
 \end{equation}
-Insertion is an isomorphism onto the space of \(2m\)-forms. The paired
-normal form shows that \(R_W(X)\) spans the radical at rank \(2m\)
+Insertion identifies \(W\) with the space of \(2m\)-forms. In paired
+normal form one sees that \(R_W(X)\) spans the radical at rank \(2m\)
 and vanishes at lower ranks. For \(m=0\) the right side is \(1\).
 
-\paragraph{One bracket.}
-We use Vergne's flag construction
-\cite[preprint, Examples~19(2)]{Ooms2011}, starting the flag with
-the central summand. For the free two-step algebra see also Oussa
-\cite[preprint, Proposition~7]{Oussa} on the corresponding polarization.
-The odd-dimensional Casimir \(x(R_W)\) occurs, up to normalization,
-in Sachkov \cite[preprint, Theorem~2]{Sachkov}.
+We use Vergne's flag construction starting with the central summand
+\cite[preprint, Examples~19(2)]{Ooms2011}. For the corresponding
+polarization of the free two-step algebra see Oussa
+\cite[preprint, Proposition~7]{Oussa}. The odd-dimensional Casimir
+\(x(R_W)\) occurs up to normalization in Sachkov
+\cite[preprint, Theorem~2]{Sachkov}.
 
-For \(1\le j\le b\) take \(W_j=\langle e_1,\ldots,e_{2j-1}\rangle\)
-with its coordinate volume and put \(u_j=R_{W_j}(Z|_{W_j})\).
-The functions \(x(u_j)\) have degrees \(j\) and commute, since
-\(Z(u_j,W_j)=0\) and the spaces are nested. At
-\(Z=\sum_{i=1}^{b-1}\eps^{2i-1,2i}\) we have \(u_j=e_{2j-1}\).
-Thus adjoining them in order to the central coordinates gives
-independent commuting functions, proving Theorem~\ref{thm:main}.
+For \(1\le j\le b\), let \(W_j=\langle e_1,\ldots,e_{2j-1}\rangle\)
+with its coordinate volume and set \(v_j=R_{W_j}(Z|_{W_j})\).
+Then \(x(v_j)\) has degree \(j\) and commutes with all preceding
+functions since \(Z(v_j,W_j)=0\). At the single form
+\(Z=\sum_{i=1}^{b-1}\eps^{2i-1,2i}\) we have \(v_j=e_{2j-1}\) for
+every \(j\), proving independence together with the central coordinates.
+The initial segments of this family attain all three bounds in
+Theorem~\ref{thm:main}.
 
-For \(n=5\) the second vector is \(z_{23}e_1-z_{13}e_2+z_{12}e_3\).
-Subtracting its contribution along \(e_1\) and reversing its sign
-gives the following convenient choice after the ten central functions,
-with \(R=R_V\) and \(\Omega=\eps^1\wedge\cdots\wedge\eps^5\).
+For \(n=5\) the second vector is precisely the map
+\(G_3(Z)=z_{23}e_1-z_{13}e_2+z_{12}e_3\) from the preceding section.
+In particular \(x(G_3(Z))=z_{23}x_1-g\) is the coefficient of \(t\)
+in the shift of the opening cubic by \(\eps^{45}\). With \(R=R_V\) and
+\(\Omega=\eps^1\wedge\cdots\wedge\eps^5\), the three functions
+to adjoin to the ten central coordinates are
 \begin{equation}\label{eq:family}
  f=x_1,\qquad g=z_{13}x_2-z_{12}x_3,\qquad
  h=\sum_{i=1}^5 x_i R_i(Z).
@@ -461,113 +575,139 @@ For the four indices \(a<b<c<d\) other than \(i\), expansion of
  R_i(Z)=(-1)^{i-1}
    (z_{ab}z_{cd}-z_{ac}z_{bd}+z_{ad}z_{bc}).
 \end{equation}
-The sign comes from deleting slot \(i\) of the volume form.
-The first two \(x\)-gradients pair to \(z_{13}z_{12}-z_{12}z_{13}=0\),
-and the last is radical. The Jacobian minor on the central columns
-in row order followed by \(x_1,x_3,x_5\) reduces to
+The sign records the omitted slot in the volume form. The first
+two gradients pair to \(z_{13}z_{12}-z_{12}z_{13}=0\), while \(R(Z)\)
+is radical. At \(Z_*=\eps^{12}+\eps^{34}\) we have \(R(Z_*)=e_5\),
+the missing direction in the introduction. For the central coordinates
+followed by \(f,g,h\), the Jacobian minor on the central columns and
+\(x_1,x_3,x_5\) is
 \[
- \det\begin{pmatrix}
+ \Delta(Z)=\det\begin{pmatrix}
  1&0&0\\
  0&-z_{12}&0\\
  R_1(Z)&R_3(Z)&R_5(Z)
  \end{pmatrix}
- =-z_{12}R_5(Z).
+ =-z_{12}R_5(Z),\qquad \Delta(Z_*)=-1 .
 \]
-It equals \(-1\) at \(Z_*=\eps^{12}+\eps^{34}\).
 
-\paragraph{Families commuting with a linear function.}
-The splitting in \eqref{eq:split} also gives a sharp cubic bound.
-Fix \(v\ne0\) and let \(B\) be a Poisson-commutative subalgebra
-of \(S(L_n)\) whose elements also commute with \(x(v)\).
-Write \(M_d(l)=m_d(L_l)-\binom l2\). For \(n\ge3\) and \(d\ge2\),
-if \(B\) admits generators of degrees at most \(d\), its transcendence
-degree is at most
+\subsection*{Families commuting with a linear function}
+
+The flag begins with a linear function. If we prescribe this function
+\(x(v)\), \(v\ne0\), the same splitting that led to the quadratic
+obstruction lowers the degree bound by one and the dimension by two.
+Here \(M_d(m)=m_d(L_m)-\binom m2\) counts the directions beyond the
+central coordinates, as in Section~\ref{sec:reduction}.
+For \(n\ge3\) and \(d\ge2\), every Poisson-commutative subalgebra
+\(B\subset S(L_n)\) generated in degrees at most \(d\) and commuting
+with \(x(v)\) satisfies
 \[
- N+1+M_{d-1}(n-2).
+ \trdeg_k B\le N+1+M_{d-1}(n-2).
 \]
-Indeed, fix \(x\) at a point of generic projected rank as in
-Section~\ref{sec:reduction}. Write \(Z=\theta\wedge\eta+\zeta\)
-as in \eqref{eq:split}. The \(U\)-components \(G(\eta,\zeta)\) of
-the gradients satisfy \(\eta(G)=0\). The terms of degree one in
-\(\eta\) in this identity give \(G(0,\zeta)=0\), so \(G\) has degree
-at most \(d-2\) in \(\zeta\). Fix a nonzero \(\eta\) preserving generic
-rank. The \(G\) lie in \(\ker\eta\) and pair to zero for \(\zeta\),
-since all terms involving \(v\) vanish. Vary just the restriction of
-\(\zeta\) to \(\ker\eta\), freezing the other entries at a point of
-generic rank in an adapted basis. Section~\ref{sec:reduction} bounds
-the rank of these components by \(M_{d-1}(n-2)\). Restoring the
-\(kv\)-components adds at most one. For \(d=3\), Theorem~\ref{thm:main}
-thus gives the exact maximum \(N+\min\{3,b\}\), attained by starting
-the flag with \(e_1=v\).
 
-\paragraph{Two brackets.}
-Choose any subspace \(W\subset V\) of dimension \(2b-1\), so \(W=V\)
-for odd \(n\). In this construction only, restrict both forms to \(W\)
-and compute the parameters \(r,s\) on \(W\). Write \(K_0=\rad(A|_W)\),
-with \(\dim K_0=2s+1\) and
-\(\rank(A|_W)=2r\), so \(s+r=b-1\). Expand
+The drop in degree is visible after specializing \(x\) at a point of
+generic projected rank as in Section~\ref{sec:reduction}. In the splitting
+\eqref{eq:split}, the \(U\)-component \(G(\eta,\zeta)\) of each
+generator's gradient satisfies \(\eta(G)=0\). The part of this
+identity linear in \(\eta\) gives \(G(0,\zeta)=0\). Every monomial
+of \(G\) therefore uses at least one \(\eta\)-coordinate, leaving
+degree at most \(d-2\) in \(\zeta\).
+
+At a point of generic projected rank we may require \(\eta\ne0\).
+With this \(\eta\) fixed, the components lie in the \((n-2)\)-space
+\(\ker\eta\) and pair to zero for \(\zeta\), since all terms involving
+\(v\) vanish. In an adapted basis we can vary \(\zeta|_{\ker\eta}\)
+freely while fixing all other entries at the chosen point.
+The polynomial-vector description in
+Section~\ref{sec:reduction} bounds the rank of the components by
+\(M_{d-1}(n-2)\). The \(kv\)-components add at most one dimension,
+giving the inequality by \eqref{eq:projection}. For \(d=3\),
+Theorem~\ref{thm:main} makes the bound \(N+\min\{3,b\}\), and the
+flag beginning with \(e_1=v\) attains it.
+
+\subsection*{Shifting the Pfaffian vector}
+
+The shift by \(\eps^{45}\) on five generators supplies a cubic and a
+quadratic, but no linear function. The missing \(x_1\) comes from the
+flag on \(\rad\eps^{45}=\langle e_1,e_2,e_3\rangle\). In general
+we combine the two constructions on a subspace \(W\subseteq V\) of
+dimension \(2b-1\), hence on \(V\) itself for odd \(n\) and on a
+hyperplane for even \(n\). The flag supplies the lower degrees on
+\(K_W=\rad(A|_W)\). If \(\dim K_W=2s_W+1\) and
+\(\rank(A|_W)=2r_W\), then \(s_W+r_W=b-1\). On restricting both
+forms to \(W\), the expansion in \eqref{eq:R} becomes
 \begin{equation}\label{eq:pencil}
- R_W(Z+tA)=\sum_{j=0}^{r} t^j u_j(Z).
+ R_W(Z+tA)=\sum_{j=0}^{r_W} t^j u_j(Z).
 \end{equation}
-The coefficients have degrees \(b-1-j\) in \(Z\). The leading one
-\(u_r\) is a nonzero constant multiple of \(R_{K_0}(Z|_{K_0})\)
-for a chosen volume on \(K_0\). Indeed \(A^{\wedge r}/r!\) fills
-a complement of \(K_0\), leaving only the restriction of \(Z\) to
-\(K_0\) in the remaining \(s\) factors.
+Each term uses \(j\) copies of \(A\), so \(u_j\) is homogeneous of
+degree \(b-1-j\) in \(Z\). In the leading term,
+\(A^{\wedge r_W}/r_W!\) fills a complement
+of \(K_W\), leaving \(s_W\) factors of \(Z|_{K_W}\).
+Consequently \(u_{r_W}\) is a nonzero constant multiple of
+\(R_{K_W}(Z|_{K_W})\) for any chosen volume on \(K_W\).
 
 The vectors at parameters \(t,t'\) pair to zero for both \(Z+tA\)
-and \(Z+t'A\). Subtract and cancel \(t-t'\) to obtain orthogonality
-for \(A\), hence for \(Z\). Comparing coefficients proves both
-identities for all \(u_i,u_j\). Also \(Z(u_j,K_0)=0\) for each \(j\),
-by the radical identity. Use the nested construction inside \(K_0\)
-through dimension \(2s+1\), then append
-\(u_{r-1},\ldots,u_0\), with the list empty for \(r=0\).
+and \(Z+t'A\). Subtracting the identities and cancelling \(t-t'\)
+gives orthogonality for \(A\), hence also for \(Z\). Comparison of
+coefficients gives both identities for every \(u_i,u_j\).
+Moreover \(Z(u_j,K_W)=0\) by the radical identity. The flag on
+\(K_W\) already ends with a multiple of \(u_{r_W}\), so we need only
+the remaining coefficients \(u_{r_W-1},\ldots,u_0\) when \(r_W>0\).
 Pairing with \(x\) gives a bi-involutive family in degrees \(1,\ldots,b\).
 
-For independence write \(K_0=E\oplus k p_0\), take an ordered basis of
-the \(2s\)-space \(E\) followed by \(p_0\) for this flag, and choose
-\(p_1,q_1,\ldots,p_r,q_r\) on a complement in paired form for \(A\).
-With stars denoting dual basis elements, set
+Independence can be seen on a pencil whose radical vector has
+distinct basis vectors as coefficients up to scale. In a decomposition
+\(K_W=E\oplus kp_0\), an ordered basis of \(E\) followed by \(p_0\)
+defines the flag. In a paired basis
+\(p_1,q_1,\ldots,p_{r_W},q_{r_W}\) of a complement, with stars
+denoting dual basis elements, the required forms on \(W\) are
 \[
- A=\sum_{i=1}^r p_i^*\wedge q_i^*,\qquad
- Z=Z_E+\sum_{i=1}^r p_{i-1}^*\wedge q_i^*
+ A=\sum_{i=1}^{r_W}p_i^*\wedge q_i^*,\qquad
+ Z=Z_E+\sum_{i=1}^{r_W}p_{i-1}^*\wedge q_i^* ,
 \]
-on \(W\), taking consecutive standard pairs for \(Z_E\) on \(E\).
-The pencil has radical generated by
-\(\sum_{i=0}^r(-t)^{r-i}p_i\), since the \(q_i\) impose the
-relations \(c_{i-1}+tc_i=0\) on the \(p_i\)-coordinates.
-The Pfaffian obtained by deleting \(p_r\) is a nonzero constant
-by triangularity. Hence \eqref{eq:pencil} gives this vector up to a
-constant, and the appended coefficients supply \(p_1,\ldots,p_r\)
-up to signs and scale. The flag already supplies \(p_0\) and \(s\)
-independent vectors in \(E\). Extend \(Z\) to \(V\) and use the
-central identity block as before.
+where \(Z_E\) pairs consecutive basis vectors of \(E\).
+Pairing with the \(q_i\) imposes \(c_{i-1}+tc_i=0\) on the
+\(p_i\)-coordinates, so the radical is generated by
+\(\sum_{i=0}^{r_W}(-t)^{r_W-i}p_i\).
+The Pfaffian obtained by deleting \(p_{r_W}\) is a nonzero constant
+by triangularity. Thus \eqref{eq:pencil} gives this vector up to a
+constant, and the appended coefficients supply \(p_1,\ldots,p_{r_W}\)
+up to signs and scale. The flag already supplies \(p_0\) and \(s_W\)
+independent vectors in \(E\). Any extension of \(Z\) to \(V\) now
+witnesses independence together with the \(N\) central coordinates.
 
-For odd \(n\) this specializes the shift and stabilizer method of
-\cite[Theorem~2]{Lobzin2025}. Indeed the \(z_{ij}\) and \(x(R_V(Z))\)
-give \(N+1\) independent Casimirs, and the stabilizer
-\(K_0\oplus\Lambda^2 V\) has the same index \(N+1\), by the odd
-dimension of \(K_0\). For generic \(Z\) all finite members of the
-pencil have maximal rank, as shown below. This explains the relation
-to that method over the reals. The construction above works directly
-over \(k\).
+For odd \(n\) this construction over \(\mathbb R\) is an instance
+of Lobzin's shift and stabilizer method \cite[Theorem~2]{Lobzin2025}.
+The \(z_{ij}\) and \(x(R_V(Z))\) are \(N+1\) independent Casimirs,
+and the stabilizer \(K_W\oplus\Lambda^2 V\) has the same index
+\(N+1\) as \(L_n\) because \(K_W\) has odd dimension. The explicit
+construction works over \(k\). For the upper bound we shall need
+every finite member of a generic odd pencil to have maximal rank
+even after imposing one irreducible equation on \(Z\).
 
 \section{Degree bounds for odd pencils}\label{sec:odd}
 
-Let \(B\) be a complete bi-involutive algebra. Over \(K=k(x,Z)\)
-the \(x\)-gradients from \(B\) span a common isotropic \(b\)-space
-\(H\), by Section~\ref{sec:reduction}. For a finite list of elements
-of \(B\) of degrees at most \(d\), write \(F_i(x,Z)\) for their
-\(x\)-gradients, of degrees at most \(d-1\). A bound on the rank of
-the \(F_i\) bounds the full Jacobian rank after adding \(N\).
-The rest of \(B\) need not satisfy any degree restriction.
+In odd dimension the Pfaffian coefficients occur in the gradient
+space of \emph{every} complete bi-involutive algebra \(B\).
+By \eqref{eq:projection} this space \(H\) over \(K=k(x,Z)\) has
+dimension \(b\) and is isotropic for both forms. For any finite
+list of elements of \(B\) in degrees at most \(d\), their
+\(x\)-gradients \(F_i(x,Z)\) have degree at most \(d-1\), with no
+restriction on the rest of \(B\). It suffices to bound the rank of
+these gradients, since the central columns add at most \(N\) to the
+Jacobian rank.
 
-Suppose \(n=2b-1\), \(\rank A=2r>0\), \(K_0=\rad A\), and
-\(\dim K_0=2s+1\). Use \eqref{eq:pencil} with \(W=V\). Since
-\(Z+tA\) has maximal rank over \(K(t)\), its radical lies in
-\(H\) after extending scalars. Thus every \(u_j\) belongs to \(H\),
-by comparing coefficients modulo \(H\). Let \(\pi:V\to V/K_0\)
-be the projection.
+For \(n=2b-1\) and \(\rank A=2r>0\), the radical \(K_0=\rad A\)
+has dimension \(2s+1\), with \(s+r=b-1\). In \eqref{eq:pencil}
+we have \(W=V\), \(K_W=K_0\) and \(r_W=r\). Over \(K(t)\) the
+form \(Z+tA\) has maximal rank, so its radical line lies in
+\(H\otimes_K K(t)\). Comparing coefficients modulo \(H\) places
+every \(u_j\) in \(H\).
+
+Under the projection \(\pi:V\to V/K_0\) the last coefficient \(u_r\)
+disappears. The others give a basis of \(\pi H\), but their degrees
+would tell us little if the coordinates of a polynomial gradient
+in this basis could have poles. To exclude such poles we test
+independence at every prime divisor.
 
 \begin{lemma}\label{lem:primitive}
 The columns \(\pi u_0,\ldots,\pi u_{r-1}\) are independent over
@@ -575,79 +715,94 @@ The columns \(\pi u_0,\ldots,\pi u_{r-1}\) are independent over
 in \(k[z_{ij}]\).
 \end{lemma}
 \begin{proof}
-It suffices to prove independence also over the fraction field of
-\(k[z_{ij}]/(p)\) for each irreducible \(p\). In either field, even
-after algebraic closure, \(Z|_{K_0}\) has maximal rank and \(Z+tA\)
-has maximal rank for every finite \(t\).
+If an irreducible \(p\) divided all maximal minors, the columns would
+be dependent over the fraction field of \(k[z_{ij}]/(p)\). We prove
+independence over each such field and over \(k(Z)\) at once.
 
-To see this, the entries of \(Z\) have transcendence degree at least
-\(N-1\). Modulo \(p\), all variables except one occurring in \(p\)
-are still independent. A skew matrix of odd size \(l\) and rank
-\(h\le l-3\) has entries of transcendence degree at most
+In either case the entries of \(Z\) have transcendence degree at least
+\(N-1\) over \(k\), since modulo \(p\) all variables except one
+occurring in \(p\) are still independent. A drop in rank of an
+odd alternating matrix costs at least three parameters. More precisely,
+in size \(m\) and rank \(h\le m-3\) the transcendence degree is at most
 \[
- \binom h2+h(l-h)=\binom l2-\binom{l-h}2\le\binom l2-3 .
+ \binom h2+h(m-h)=\binom m2-\binom{m-h}2\le\binom m2-3 .
 \]
-Indeed, some principal \(h\)-block is invertible, as seen by choosing
-coordinate vectors forming a basis modulo the radical. Its rows
-determine the remaining block by skewness and the rank condition.
-This count also covers \(h=0\). Apply it in a basis adapted to \(K_0\),
-allowing all entries outside the restriction to be free. For \(Z+tA\)
-one further parameter \(t\) recovers \(Z\), still giving at most \(N-2\).
-Both rank drops are impossible.
+For \(h>0\), coordinate vectors forming a basis modulo the radical
+give an invertible principal \(h\)-block. Its rows determine the
+remaining block by skewness and the rank condition, and the count
+is immediate for \(h=0\). In a basis adapted to \(K_0\), a rank drop on
+\(K_0\) would therefore leave at most \(N-3\) parameters even with
+all other entries free. A rank drop of \(Z+tA\) at any finite
+\(t\) in the algebraic closure would leave at most \(N-2\), allowing
+one more parameter to recover \(Z\). Both are impossible.
 
-It follows that \(u_r\ne0\) and the polynomial vector \(u(t)\) in
-\eqref{eq:pencil} has no common zero of its entries. It has least degree
-among nonzero polynomial kernel vectors of \(Z+tA\). Indeed the kernel
-over the rational function field in \(t\) is a line, and coprimality
-makes every polynomial vector on it a polynomial multiple of \(u(t)\).
+Consequently \(u_r\ne0\) and the entries of
+\(u(t)=R_V(Z+tA)\) have no common zero. As the kernel over the rational
+function field in \(t\) is a line, every polynomial kernel vector is
+a polynomial multiple of \(u(t)\). In particular \(r\) is the least
+degree of a nonzero one.
 
-If \(u_j\) were the first coefficient dependent on its predecessors,
-choose \(c_1,\ldots,c_j\) so that the coefficient of \(t^j\) in
-\((1+c_1t+\cdots+c_jt^j)u(t)\) vanishes. Truncate this product below
-degree \(j\). It still solves the pencil equation, since the pencil
-is linear in \(t\) and the omitted coefficient at \(j\) is zero.
-Its constant term \(u_0\ne0\) contradicts minimality. Thus all \(r+1\)
-coefficients are independent. Each is \(Z\)-orthogonal to \(K_0\),
-and their span meets \(K_0\) precisely in the radical line spanned by \(u_r\)
-over the field under consideration. This proves the projected
-independence in both cases.
+A dependence of \(u_j\) on its predecessors would let us kill the
+coefficient of \(t^j\) in
+\((1+c_1t+\cdots+c_jt^j)u(t)\) for suitable scalars \(c_i\).
+The truncation below degree \(j\) would still solve the pencil
+equation, since multiplication by \(Z+tA\) raises degrees by at
+most one and the omitted coefficient at \(j\) is zero. Its constant
+term \(u_0\ne0\) contradicts minimality. All \(r+1\) coefficients
+are therefore independent. Their span is \(Z\)-orthogonal to \(K_0\)
+and meets \(K_0\) precisely in the radical line of \(Z|_{K_0}\)
+spanned by \(u_r\). The first \(r\) projections remain independent.
 \end{proof}
 
-For the related differential rank criterion for shifts under regularity
-of the affine pencil and of the restriction to the stabilizer,
-see Molev and Yakimova \cite[preprint, Lemma~2.1(ii)]{MY}.
+Molev and Yakimova \cite[preprint, Lemma~2.1(ii)]{MY} give a related
+differential rank criterion for Lie algebras of Kostant type with
+the codimension-two property and \(\ind\mathfrak g_\xi=\ind\mathfrak g\),
+where \(\mathfrak g_\xi\) is the stabilizer of the frozen argument.
+Their regularity conditions on the affine pencil and the restriction
+to the stabilizer correspond to the two rank counts above. Here
+independence modulo each irreducible \(p\) also controls denominators.
 
-The projection \(\pi H\) is isotropic for the symplectic form induced
-by \(A\), hence has dimension at most \(r\). The lemma supplies a basis.
-In the expansion
+The symplectic form induced by \(A\) bounds \(\dim\pi H\) by \(r\).
+Lemma~\ref{lem:primitive} therefore gives a basis of \(\pi H\) and
+leaves exactly \(b-r=s+1\) dimensions in \(H\cap K_0\), with scalars
+extended to \(K\). In the expansion
 \[
  \pi F_i=\sum_{j=0}^{r-1} f_{ij}(x,Z)\,\pi u_j
 \]
-all coefficients are polynomials. By Cramer's rule any irreducible
-factor in a reduced denominator would divide every maximal minor.
-Coprimality of these minors is preserved on adjoining the variables \(x_i\).
-Moreover \(\deg f_{ij}+b-1-j\le d-1\) for each nonzero term,
-since the columns are homogeneous and independent, so the terms of
-highest degree cannot cancel. The column degrees are \(b-1,b-2,\ldots,s+1\).
-Thus
+any prime factor of a reduced denominator would divide every maximal
+minor by Cramer's rule. The minors remain coprime on adjoining the
+\(x_i\), so the coefficients are polynomials. Since the columns are
+homogeneous and independent, their highest-degree contributions
+cannot cancel. Every nonzero term satisfies
+\(\deg f_{ij}+b-1-j\le d-1\).
+
+Of the column degrees \(b-1,b-2,\ldots,s+1\), only those strictly
+below \(d\) can therefore occur. Including the \(s+1\) dimensions
+lost in projection gives
 \[
- \dim\operatorname{span}\{F_i\}
- \le (s+1)+\min\{r,\max\{0,d-s-1\}\}.
+ \dim_K\operatorname{span}\{F_i\}
+ \le (s+1)+\min\{r,\max\{0,d-s-1\}\}
+ =\min\{b,\max\{s+1,d\}\}.
 \]
-Here \(s+1=\dim(H\cap K_0)\). If \(d<b\) this bound is strictly
-less than \(b\), so such elements cannot generate \(B\). For regular
-\(A\) we have \(s=0\) and the bound is \(\min\{d,b\}\).
-Adding \(N\) gives \eqref{eq:filtered}. For \(A=0\) this bound is
-just completeness, including the case \(n=1\).
+Adding \(N\) proves \eqref{eq:filtered}. Since \(r>0\) implies
+\(s+1<b\), the gradients cannot span \(H\) for \(d<b\). For regular
+\(A\) the rank bound is \(\min\{d,b\}\). If \(A=0\), including
+\(n=1\), the filtered bound follows from completeness alone.
 
-\section{Degree bounds for even pencils}\label{sec:even}
+\section{The Pfaffian hypersurface and the degree bounds}\label{sec:even}
 
-Now \(n=2b\). Retain the notation \(F_i,H\) of
-Section~\ref{sec:odd}. The bound \eqref{eq:filtered} is automatic
-for \(A=0\). Suppose \(\rank A=2r>0\). The moving radical
-line of the odd case is replaced by \(r\) planes at finite exceptional
-parameters. We first record the factorization property needed to
-compare these planes.
+For \(n=2b\) the generic form \(Z+tA\) is invertible. There is no
+radical line to follow, but the inverse has a pole along the Pfaffian
+hypersurface. Its numerator will give a common direction there for
+the gradients of a complete algebra. We keep \(K,H,F_i\) as in
+Section~\ref{sec:odd} and assume \(\rank A=2r>0\), since for \(A=0\)
+the bound \eqref{eq:filtered} follows from completeness.
+
+\subsection*{A common column on the Pfaffian hypersurface}
+
+We shall need both the existence of a primitive column and a lower
+bound on its degree. The extra variables \(x,t\) in the following
+lemma allow the change of coordinates \(X=Z+tA\).
 
 \begin{lemma}\label{lem:pf-ring}
 For a variable alternating matrix \(X\) of size \(2b\), the ring
@@ -660,255 +815,320 @@ has degree at least \(b-1\), where degree is the largest index of
 a nonzero homogeneous component among its entries.
 \end{lemma}
 \begin{proof}
-Define the Pfaffian by the top exterior power divided by \(b!\) in
-the chosen volume. For \(b=1\) the assertions are immediate.
-Inductively, \(\Pf X\) is irreducible. In its expansion in the first
-row it is linear with coprime coefficients. For instance the
-coefficients at \(X_{13}\) and \(X_{14}\) are, up to sign, irreducible
-Pfaffians on different index sets, hence nonassociate. The same
-argument works after setting \(X_{12}=0\). Thus \(S\) is a domain
-and \(a=X_{12}\) is prime in it.
+The coefficient of the chosen volume form in \(X^{\wedge b}/b!\)
+is \(\Pf X\). For \(b=1\) the quotient simply sets \(X_{12}=0\),
+and both assertions follow. For \(b\ge2\) expansion in the first
+row proves irreducibility by induction. The coefficients at \(X_{13}\)
+and \(X_{14}\) are, up to sign, irreducible Pfaffians on different
+index sets. They are coprime, so the linear polynomial in the first
+row is primitive even after setting \(X_{12}=0\). In particular
+\(S\) is a domain and \(a=X_{12}\) is prime in it.
 
-After inverting \(a\), split off the first coordinate plane. For
-\(i,j>2\) the remaining entries are
+Inverting \(a\) allows us to split off the first coordinate plane.
+Making the other basis vectors orthogonal to it changes the remaining
+entries to
 \[
- X'_{ij}=X_{ij}-(X_{1i}X_{2j}-X_{1j}X_{2i})/a .
+ X'_{ij}=X_{ij}-(X_{1i}X_{2j}-X_{1j}X_{2i})/a\qquad(i,j>2)
 \]
-This triangular change of variables is invertible, and
-\(\Pf X=a\Pf X'\) by adding multiples of the first two basis
-vectors to the others to make them orthogonal to the plane.
-Thus \(S[1/a]\) is a polynomial and Laurent polynomial extension
-of the smaller Pfaffian ring, so has unique factorization.
-For clarity, every irreducible of \(S\) not associated to \(a\)
-remains irreducible there. In a putative factorization clear powers
-of \(a\) and strip them from both numerators. Primality of \(a\)
-leaves a factorization in \(S\). Such an irreducible is consequently
-prime in \(S[1/a]\) and also in \(S\), since if it divides a product
-after localization, powers of \(a\) can be cancelled from the
-resulting divisibility of one factor. Factorizations exist by
-induction on degree in this positively graded domain.
+and gives \(\Pf X=a\Pf X'\). The change is triangular and invertible.
+Hence \(S[1/a]\) is a polynomial and Laurent polynomial extension of
+the smaller Pfaffian ring, with unique factorization by induction.
 
-Finally, a vector of degree below \(b-1\) lifts to a polynomial
-vector \(w\) of that degree. If \(Xw=0\) modulo the Pfaffian,
-then \(Xw=0\) before reduction by degree. The generic matrix is
-invertible, so \(w=0\).
+To descend unique factorization, consider an irreducible element of
+\(S\) not associated to \(a\). It remains irreducible in \(S[1/a]\),
+since clearing denominators and removing all powers of the prime
+\(a\) from the numerators would give a factorization in \(S\).
+It is therefore prime after localization. If it divides a product
+in \(S\), it divides one factor up to a power of \(a\). Primality of
+\(a\) lets us cancel that power from the cofactor. This proves
+primality in \(S\), where factorizations exist by induction on degree
+in the positively graded domain.
+
+A vector of degree less than \(b-1\) lifts to a polynomial vector \(w\)
+of the same degree. Then \(Xw\) has degree less than \(b=\deg\Pf X\),
+so if it vanishes modulo \(\Pf X\) it already vanishes before reduction.
+Generic invertibility of \(X\) forces \(w=0\).
 \end{proof}
 
-Use the skew adjugate \(C(X)\), viewed as a map from \(V^*\) to \(V\).
-Its entries are signed complementary Pfaffians of degree \(b-1\),
-with signs chosen so that \(XC(X)=(\Pf X)I\). Indeed take
-\(C_{ji}=\partial(\Pf X)/\partial X_{ij}\) for \(i<j\) and
-extend by skewness. Diagonal entries of the product follow by
-expansion along a row. Off the diagonal the expansion repeats an
-index and vanishes. At corank two the image of \(C(X)\) equals
-\(\rad X\), since some complementary Pfaffian is nonzero and a
-nonzero skew matrix has rank at least two. Its kernel is then
-the annihilator of \(\rad X\).
+Let \(p=\Pf X\). The skew adjugate \(C(X)\) has entries
+\(C_{ji}=\partial p/\partial X_{ij}\) for \(i<j\), extended by
+skewness. These are signed complementary Pfaffians of degree \(b-1\).
+Expansion along a row gives \(XC(X)=C(X)X=pI\), since an off-diagonal
+entry repeats an index. We regard forms as matrices acting on coordinate
+columns.
 
-Over \(K\) the polynomial \(\Pf(Z+tA)\) has degree \(r\) and
-distinct roots \(t_1,\ldots,t_r\) in an algebraic closure. Indeed
-higher coefficients vanish by rank, and in a paired basis for \(A\)
-we can specialize \(Z\) to distinct multiples of the same pairs
-and a nondegenerate form on \(\rad A\). At each root put
-\(E_j=\rad(Z+t_jA)\). The derivative of the Pfaffian there is
-the volume coefficient of
-\[
- A\wedge (Z+t_jA)^{\wedge(b-1)}/(b-1)! .
-\]
-Its nonvanishing says exactly that \(E_j\) is a plane and that \(A\)
-is nondegenerate on it, by the paired normal form. The planes are
-mutually \(A\)-orthogonal by subtracting their two radical identities.
-They sum directly to a complement of \(\rad A\).
-
-Take intersections and ranks over the splitting field of the Pfaffian.
-Extension of scalars preserves rank. At each root, \(H\cap E_j\) has
-dimension at least one, since
-\(H\) maps to an isotropic subspace modulo \(E_j\), of dimension at
-most \(b-1\). It cannot contain \(E_j\), by \(A\)-isotropy. Thus the
-restrictions of \(A H\) to \(E_j\) span a line. Indeed they annihilate
-\(H\cap E_j\), and a nonzero vector of the intersection gives a nonzero
-restriction. Consequently the columns of
-\[
- C(Z+t_jA) A F_i(x,Z)
-\]
-span at most a line at each root. Here forms act by their matrices
-on coordinate columns. Stacking these \(r\) maps \(C(Z+t_jA)A\)
-gives a map on \(V\) with kernel \(\rad A\). Indeed a vector in
-this kernel is \(A\)-orthogonal to every \(E_j\), hence to their
-sum and to \(\rad A\).
-
-To compare the lines, in the ring of Lemma~\ref{lem:pf-ring} take the
-matrix with columns
+The adjugate allows us to follow \(X^{-1}AF_i\) up to the hypersurface
+by multiplying by \(p\). Before reducing modulo \(p\), we work in
+\(k[x,X,t]\), identified with \(k[x,Z,t]\) by \(X=Z+tA\).
+For \(Y_i=AF_i(x,X-tA)\) the resulting columns are
 \begin{equation}\label{eq:factor}
- D_i=C(X)A F_i(x,X-tA).
+ D_i=C(X)Y_i,\qquad XD_i=pY_i .
 \end{equation}
-All \(2\times2\) minors vanish in \(S\). Indeed, writing \(X=Z+tA\)
-identifies \(S\) with \(k[x,Z,t]/(\Pf(Z+tA))\). The equation has positive
-\(t\)-degree, so its ideal intersects \(k[x,Z]\) trivially. Since \(S\)
-is a domain it embeds in its localization over \(K\). There the minors vanish at all roots of the
-square-free equation and hence vanish in the quotient.
+Completeness makes \(H\) Lagrangian for \(X\) over \(K(t)\).
+Each \(Y_i\) annihilates \(H\) by \(A\)-isotropy, so \(X^{-1}Y_i\)
+belongs to \(H\). Consequently \(D_i^{\mathsf T}Y_j=0\) as a
+polynomial identity.
 
-If some column is nonzero, divide it by the greatest common divisor
-of its entries to obtain a primitive vector \(w\). The rank bound
-and unique factorization give \(D_i=g_i w\) with \(g_i\in S\)
-for all \(i\), as in Proposition~\ref{prop:plane}. Now \(Xw=0\),
-so \(\deg w\ge b-1\). Since \(\deg D_i\le b-1+d-1\) and degrees
-add in the graded domain, the \(g_i\) have representatives of degree
-at most \(d-1\). On setting \(X=Z+tA\), the row \((g_i)_i\) is
-therefore polynomial in \(t\) of degree at most \(d-1\).
-Each row of the stacked columns at the roots is a multiple of an
-evaluation of this one row. Their rank is at most \(\min\{r,d\}\)
-by taking its coefficient rows. The bound also holds if all columns
-in \eqref{eq:factor} vanish.
+The \(D_i\) are radical vectors modulo \(p\), so we look for their
+wedge in the first variation as in \eqref{eq:derivative}.
+For \(\alpha<\gamma\) let \(\partial=\partial/\partial X_{\alpha\gamma}\),
+with \(x,t\) fixed. Differentiating \(XD_j=pY_j\) before reduction
+and multiplying on the left by \(D_i^{\mathsf T}\) gives
+\[
+ \begin{aligned}
+ (D_i)_\alpha(D_j)_\gamma-(D_i)_\gamma(D_j)_\alpha
+ &=D_i^{\mathsf T}(\partial X)D_j\\
+ &=p\bigl(Y_i^{\mathsf T}\partial D_j+D_i^{\mathsf T}\partial Y_j\bigr).
+ \end{aligned}
+\]
+Here \(D_i^{\mathsf T}X=-pY_i^{\mathsf T}\) and the coefficient of
+\(\partial p\) vanishes by the preceding identity. In particular the
+derivative of \(F_j(x,X-tA)\) occurs only in terms divisible by \(p\).
+All \(2\times2\) minors vanish on passage to \(S\).
 
-It follows that the \(F_i\) span at most \(\min\{r,d\}\) dimensions
-modulo \(\rad A\). On \(\rad A\) the generic \(Z\) is nondegenerate,
-so at most \(b-r\) dimensions are lost in projection. For regular
-\(A\) we obtain \(\min\{b,d\}\) as required. The family of
-Section~\ref{sec:attain} attains each bound for regular \(A\) by
-taking its initial segment.
+If some column survives in \(S\), dividing it by the greatest common
+divisor of its entries gives a primitive vector \(w\). Every column
+is proportional to \(w\) over the fraction field. As in
+Proposition~\ref{prop:plane}, primitivity and unique factorization
+ensure that the multipliers themselves lie in \(S\). We obtain
+\begin{equation}\label{eq:primitive-factor}
+ D_i=g_iw,\qquad g_i\in S,\qquad Xw=0 .
+\end{equation}
+The lower bound \(\deg w\ge b-1\) from Lemma~\ref{lem:pf-ring}
+accounts for the entire degree of the skew adjugate. Since degrees
+add in the graded domain and \(\deg D_i\le b-1+d-1\), each \(g_i\)
+has a representative of total degree at most \(d-1\).
+
+\paragraph{Recovering the projected rank.}
+In the coordinates \(x,Z,t\) the equation of the hypersurface is
+\(P(t)=\Pf(Z+tA)\). Its \(t\)-degree is \(r\), since the highest
+nonzero exterior power of \(A\) fills a \(2r\)-dimensional complement
+of \(K_0=\rad A\), leaving the Pfaffian of the generic restriction of
+\(Z\) to \(K_0\). By contrast,
+\begin{equation}\label{eq:adj-degree}
+ \deg_t\bigl(C(Z+tA)A\bigr)\le r-1 .
+\end{equation}
+In a basis adapted to \(K_0\), each column of \(C\) used in the
+product omits one of the \(2r\) indices supporting \(A\). At most
+\(r-1\) pairs in its complementary Pfaffians can come from \(A\).
+
+This difference of one degree identifies the kernel of the
+\(K\)-linear map on \(V_K=V\otimes_k K\) given by
+\begin{equation}\label{eq:phi}
+ \Phi:V_K\longrightarrow \bigl(K[t]/(P)\bigr)^n,\qquad
+ u\longmapsto [C(Z+tA)Au].
+\end{equation}
+If \(\Phi(u)=0\), then \(C(Z+tA)Au\) is divisible by \(P\) and has
+smaller \(t\)-degree, so it vanishes identically. Multiplication by
+\(Z+tA\) gives \(P(t)Au=0\). Hence \(\ker\Phi=K_0\otimes_k K\).
+
+The natural map \(S\to K[t]/(P)\) takes \(D_i\) to \(\Phi(F_i)\).
+If these vectors do not all vanish, they lie in the
+\(K\)-span of
+\[
+ [w],\ [tw],\ \ldots,\ [t^{d-1}w],
+\]
+since the representatives of the \(g_i\) have \(t\)-degree at most
+\(d-1\) after substitution. This span has dimension at most
+\(\min\{r,d\}\) because \(\deg_t P=r\). We obtain the same bound on
+the rank of the \(F_i\) modulo \(K_0\), also when all images vanish.
+Projection loses at most \(s=b-r\) dimensions since \(Z|_{K_0}\) is
+generically nondegenerate and \(H\cap K_0\) is isotropic. For regular
+\(A\) this proves the required rank bound \(\min\{b,d\}\).
 
 \subsection*{The leading coefficient for singular frozen forms}
 
-Suppose now \(1\le r<b\) and put \(s=b-r\), so
-\(K_0=\rad A\) has dimension \(2s\). In a basis adapted to \(K_0\)
-write \(Z_{K_0,*}=(M\;Y)\) for the last \(2s\) rows of \(Z\).
-Here \(Y\) is the alternating block on \(K_0\), and the entries
-of the rectangular block \(M\) are independent variables.
+The loss in projection matters already for \(n=8\) and \(\rank A=4\).
+Here \(r=s=2\). For cubics the preceding estimate allows two directions
+modulo \(K_0\) and two more in \(K_0\). Together with the \(28\)
+central coordinates this gives \(32\), the threshold for completeness.
+The sharp bound is \(31\). The missing restriction comes from the
+leading coefficient of \(P\), which now has positive degree in \(Z\).
 
+For \(1\le r<b\) we have \(\dim K_0=2s\). In an adapted basis
+let \(Z_{K_0,*}=(M\;Y)\) denote the last \(2s\) rows of \(Z\), with
+\(Y\) the alternating block on \(K_0\). The coefficient
+\(f=[t^r]P(t)\) is a nonzero constant times \(\Pf Y\), hence
+irreducible of degree \(s\). The same degree occurs in the kernel
+of these rows.
+
+\begin{samepage}
+\begingroup
+\setlength{\spaceskip}{0.30em plus 0.05em minus 0.08em}
 \begin{lemma}\label{lem:rows}
 A nonzero polynomial vector \(y\in k[x,z]^n\) satisfying
 \(Z_{K_0,*}y=0\) has degree at least \(s\).
 \end{lemma}
+\endgroup
 \begin{proof}
-Write \(y=(u,v)\), so \(Mu+Yv=0\). Since \(Y\) is generically
-invertible, \(u\ne0\). Take a monomial of degree \(h\) in the entries
-of \(Y\) with nonzero vector coefficient \(u'\) in \(u\). We may
-assume \(h<s\). At least \(2s-2h\) row indices do not occur in
-that monomial. For each such \(i\), row \(i\) of \(Yv\) contributes
-nothing to its coefficient, so \(M_{i,*}u'=0\). The part of \(u'\)
-independent of row \(i\) of \(M\) must vanish, by taking terms of
-degree one in that row. Thus every monomial of \(u'\) uses a variable
-from each of those rows. It follows that
-\(\deg y\ge h+2s-2h\ge s\). The bound is attained. For any nonzero
-constant \(u_0\in k^{2r}\), take
-\(u=(\Pf Y)u_0\) and \(v=-C(Y)M u_0\).
+Every monomial \(m\) occurring in a nonzero component \(y_j\) must
+involve each prescribed row index \(i\ne j\). Otherwise in the
+equation \(\sum_\ell z_{i\ell}y_\ell=0\) the monomial \(z_{ij}m\)
+could come only from \(z_{ij}y_j\), up to sign. Since \(m\) involves
+at least \(2s-1\) distinct row indices and each variable accounts for
+at most two, we have \(\deg m\ge s\). The adjugate identity
+\(YC(Y)=(\Pf Y)I\) gives a vector attaining equality,
+\[
+ y=\bigl((\Pf Y)u_0,-C(Y)Mu_0\bigr),\qquad 0\ne u_0\in k^{2r}.\qedhere
+\]
 \end{proof}
+\end{samepage}
 
-We claim that the images of the \(F_i\) modulo \(K_0\) span at most
-\(\max\{1,d-s\}\) dimensions. Otherwise the stacked columns have
-rank greater than this number, so the factorization \(D_i=g_i w\)
-above is nonzero.
-Put
+We claim that the \(F_i\) have rank at most \(\max\{1,d-s\}\)
+modulo \(K_0\). A larger rank would force a multiplier of high
+\(t\)-degree in \eqref{eq:primitive-factor}. We compare its
+leading coefficient with \(f\) in the polynomial ring \(k[x,Z]\),
+where divisibility by \(f\) still imposes a condition.
+
+Suppose the rank exceeds \(a=\max\{1,d-s\}\). Some \(D_i\) survives
+in \(S\). If \(\deg w=\ell=b-1+q\), with \(q\ge0\), the \(g_i\)
+have representatives of total degree at most \(d-1-q\). At least one
+such representative \(G\) has \(t\)-degree \(j\ge a\). Otherwise all
+the images under \(\Phi\) would lie in the span of
+\([w],\ldots,[t^{a-1}w]\). The leading coefficient \(G_j\) of \(G\)
+satisfies
 \[
- P(t)=\Pf(Z+tA),\qquad f=[t^r]P(t).
+ 0\le\deg G_j\le d-1-q-j\le s-1-q<s ,
 \]
-The coefficient \(f\) is a nonzero constant times \(\Pf Y\), hence
-irreducible of degree \(s\). In these coordinates let
-\(\ell=\deg w=b-1+q\), with \(q\ge0\). Represent \(w\) modulo \(P\)
-by a vector \(W(t)\) of total degree \(\ell\) and, subject to this,
-least possible \(t\)-degree \(m\). Represent the \(g_i\) by polynomials
-of total degree at most \(d-1-q\).
+so \(f\nmid G_j\) and \(q\le s-1\).
 
-The polynomial vector \((Z+tA)W\) is nonzero by generic invertibility
-and divisible by \(P\), so \(m\ge r-1\). Some multiplier
-representative \(G\) has \(t\)-degree \(j\ge\max\{1,d-s\}\), since
-otherwise the multiplier row would have at most \(\max\{1,d-s\}\)
-coefficient rows and the stacked rank could not be larger. The nonzero leading
-coefficient of \(G\) thus has degree at most
+Among lifts of \(w\) of total degree \(\ell\) in \(k[x,Z,t]^n\),
+let \(W(t)\) have least \(t\)-degree \(m\), with leading coefficient
+\(W_m\). The vector \((Z+tA)W\) is nonzero by generic invertibility
+and divisible by \(P\), whence \(m\ge r-1\). For the index \(i\)
+corresponding to \(G\), the factorization in \(S\) gives
 \[
- d-1-q-j\le s-1-q<s.
+ GW\equiv C(Z+tA)AF_i(x,Z)\pmod{P(t)} .
 \]
-On the other hand \(C(Z+tA)A F_i(x,Z)\) has \(t\)-degree at most
-\(r-1\) for every \(i\). The entries of \(C\) are Pfaffians on
-\(2b-2\) indices, and each column of \(C\) used in \(CA\) omits one
-of the \(2r\) indices supporting \(A\). Thus at most \(r-1\) pairs can
-come from \(A\).
+Since \(j\ge1\), the left side has \(t\)-degree \(m+j\ge r\),
+whereas the right side has degree at most \(r-1\) by
+\eqref{eq:adj-degree}. The leading coefficient of the difference
+is therefore \(G_jW_m\). Since \(f\mid G_jW_m\) and \(f\nmid G_j\),
+primality gives \(f\mid W_m\) entry by entry.
 
-Now \(m+j\ge (r-1)+1=r\). Comparing leading coefficients in the
-congruence of \(GW\) to the corresponding column modulo \(P\)
-shows that \(f\) divides every entry of \(W_m=[t^m]W\), since it
-cannot divide the leading coefficient of \(G\). If \(m\ge r\),
-subtract \(t^{m-r}P(t)\,W_m/f\) from \(W\). This lowers the \(t\)-degree
-without increasing total degree, since \(\deg W_m\le\ell-m\) and
-\(\deg P=b=r+s\).
-Minimality forces \(m=r-1\). Thus \((Z+tA)W=P c\) with \(c\)
-independent of \(t\).
-The top coefficient gives \(A W_m=f c\), so \(c\) vanishes on
-\(K_0\). Restricting the equation to its last \(2s\) rows gives
-\(Z_{K_0,*}W=0\). Consequently \(W_m/f\) is a nonzero polynomial
-vector killed by these rows, of degree at most
-\(\ell-(r-1)-s=q\le s-1\). This contradicts Lemma~\ref{lem:rows}.
+If \(m\ge r\), the lift
+\[
+ W-t^{m-r}P(t)\,W_m/f
+\]
+has smaller \(t\)-degree without increasing total degree, since
+\(\deg W_m\le\ell-m\) and \(\deg P=b=r+s\).
+It cannot have total degree below \(\ell=\deg w\). Minimality
+therefore forces \(m=r-1\), so
+\[
+ (Z+tA)W=P(t)c,\qquad AW_m=fc
+\]
+for a covector \(c\) independent of \(t\). The second identity says
+that \(c\) annihilates \(K_0\). In the last \(2s\) rows the first
+identity now gives \(Z_{K_0,*}W=0\). In particular \(W_m/f\) is
+a nonzero polynomial vector killed by these rows, of degree at most
+\(\ell-(r-1)-s=q\le s-1\), contrary to Lemma~\ref{lem:rows}.
 
-Projection loses at most \(s\) dimensions, giving the bound
-\(s+\max\{1,d-s\}=\max\{s+1,d\}\). Together with the bound \(b\)
-this proves \eqref{eq:filtered} in even dimension.
+Restoring at most \(s\) dimensions gives the rank bound
+\(s+\max\{1,d-s\}=\max\{s+1,d\}\). Together with \(\dim H=b\)
+and the \(N\) central columns this proves \eqref{eq:filtered} in
+even dimension. In the example above only one projected direction
+is available to cubics.
 
-\paragraph{Sharpness.}
-The initial segments in Section~\ref{sec:attain} give \(N+\min\{d,b\}\)
-independent elements in a complete bi-involutive algebra for every
-\(A\). Hence \eqref{eq:filtered} is sharp when \(d\ge s+1\).
-When \(s+1<b\), the bound is strictly less than \(N+b\) for \(d<b\).
-This gives the asserted minimum for odd \(n\) with \(A\ne0\) and
-for even \(n\) with \(\rank A\ge4\). For \(n\le6\) it follows for
-every \(A\) from Theorem~\ref{thm:main}, since \(b\le3\).
+\subsection*{Sharpness and the low-degree reduction in both parities}
 
-\paragraph{Reduction in low degrees.}
-For \(A=0\) the extension in Section~\ref{sec:reduction} realizes
-\(m_d(L_n)\) inside a complete algebra. Conversely any such list
-generates a commuting algebra, so cannot be longer.
-For \eqref{eq:smaller} let \(A\ne0\) and \(d\le s+1\).
-Write \(K_0=\rad A\) on \(V\) and put \(l=2s+1\).
-For the upper bound choose a point \((x_*,Z_*)\) at which the
-low-degree gradients \(F_i\) have their generic rank, and fix
-\(x=x_*\). When \(n\) is odd the projection estimate in
-Section~\ref{sec:odd} puts all \(F_i\) in \(K_0\). Vary just the
-block of \(Z\) on \(K_0\), keeping the other entries at their values
-at \(Z_*\) in an adapted basis. The vectors remain isotropic and retain
-their rank at the chosen point. Section~\ref{sec:reduction} bounds
-this rank by \(m_d(L_l)-\binom l2\).
+For each \(A\), the complete family of Section~\ref{sec:attain}
+supplies \(N+\min\{d,b\}\) independent elements of degree at most \(d\).
+It attains \eqref{eq:filtered} simultaneously for all \(d\ge s+1\).
+When \(s+1<b\) and \(d<b\), the bound is strictly less than \(N+b\)
+in every complete bi-involutive algebra. Since a generating set
+contains a transcendence basis, no such algebra can be generated in
+degrees at most \(d\). The least generating degree is \(b\) for odd \(n\)
+with \(A\ne0\) and for even \(n\) with \(\rank A\ge4\).
+When \(n\le6\), Theorem~\ref{thm:main} gives the same conclusion
+for every \(A\) since \(b\le3\).
 
-When \(n\) is even, the projections modulo \(K_0\) span at most one
-dimension at every point, since the generic bound forces all their
-\(2\times2\) minors to vanish. We may take \(Z_*|_{K_0}\) nondegenerate.
-Choose a
-complement to \(K_0\) with basis \(e,c_2,\ldots,c_{2r}\), taking
-\(e\) to lift the projected line at the chosen point if it is nonzero.
-Adjust each \(c_j\) by a vector of \(K_0\) so that \(Z_*(c_j,K_0)=0\).
-Set \(U=K_0+ke\) and vary only \(Z|_U\) in this basis. Project the
-\(F_i\) onto \(U\) along the \(c_j\). This preserves all pairings.
-Indeed the components in the complement to \(K_0\) are mutually
-proportional, so their pairings vanish both before and after projection,
-and the discarded components are orthogonal to \(K_0\) throughout
-the slice. At \(Z_*\) nothing is discarded. The projected vectors
-are polynomials of degree at most \(d-1\) in the entries of \(Z|_U\),
-so the same rank bound follows.
+Below the threshold \(s+1\), the bound in \eqref{eq:filtered} can
+overestimate the length, as it did for linear functions on \(L_5\).
+When \(A=0\), the elements of degree at most \(d\) in a complete
+bi-involutive algebra generate a Poisson-commutative algebra of
+transcendence degree at most \(m_d(L_n)\). Conversely, the polynomial
+vectors realizing \(M_d(n)\) in Section~\ref{sec:reduction} give,
+with the central coordinates, an independent list of length
+\(m_d(L_n)\) inside a complete algebra for every \(d\).
 
-For the reverse inequality, use \(W=V\) in odd dimension. In even
-dimension take a hyperplane \(W\) obtained by omitting the second
-vector of one of the paired planes of \(A\). In both cases
-\(U=\rad(A|_W)\) has dimension \(l\). In the construction of
-Section~\ref{sec:attain}, replace the flag on \(U\) by a complete
-family for the single bracket on \(U\) attaining \(m_d(L_l)\) in
-degrees at most \(d\), as supplied by Section~\ref{sec:reduction}.
-Use all \(N\) central coordinates, counting those on \(U\) only once.
-The appended pencil coefficients are orthogonal to \(U\) for both
-forms and independent modulo \(U\) by Lemma~\ref{lem:primitive}
-on \(W\) when any are appended. Thus the new family is complete and
-attains \eqref{eq:smaller}.
+For \(A\ne0\) and \(d\le s+1\) the projection estimates explain why
+the same odd number \(m=2s+1\) occurs in \eqref{eq:smaller} in both
+parities. In odd dimension the gradients lie in \(K_0=\rad A\), of
+dimension \(m\). In even dimension \(\dim K_0=m-1\), and at most
+one direction survives modulo \(K_0\).
 
-For even \(n\) and rank two, \(l=n-1\) and \(s+1=b\). A list of
-\(N+b\) independent elements in a complete bi-involutive algebra
-itself generates a complete one, so \eqref{eq:smaller} gives the
-claimed equality of minimum degrees. This proves
-Theorem~\ref{thm:bi}. \hfill\(\square\)
+The difficulty in applying the single-bracket bound is to retain the
+rank while varying a form on a fixed \(m\)-space. At a point
+\((x',Z')\) of generic rank for the \(F_i\) we fix \(x=x'\), requiring
+also that \(Z'|_{K_0}\) be nondegenerate in the even case.
+If \(n\) is odd, varying only the block of \(Z\) on \(K_0\)
+in an adapted basis preserves isotropy and retains
+the required rank at \(Z'\). The resulting vectors on \(K_0\) have
+degree at most \(d-1\). Their rank is therefore at most
+\(M_d(m)=m_d(L_m)-\binom m2\) by Section~\ref{sec:reduction}.
+
+If \(n\) is even, the projected line may move as \(Z\) varies.
+In a complement of \(K_0\) with basis \(e,c_2,\ldots,c_{2r}\),
+let \(e\) lift the projected line at \((x',Z')\) if the image there
+is nonzero. Since \(Z'|_{K_0}\) is nondegenerate, adding vectors of
+\(K_0\) to the \(c_j\) makes \(Z'(c_j,K_0)=0\). Now only the block on
+\(U=K_0+ke\) varies, and we project the \(F_i\) onto \(U\) along
+the \(c_j\).
+
+This projection preserves every pairing. The components complementary
+to \(K_0\) span at most a line throughout the slice, since their
+\(2\times2\) minors vanish identically. They pair to zero both
+before and after projection, and the discarded components stay
+orthogonal to \(K_0\). At the chosen point nothing is discarded.
+The projected vectors on \(U\) still have degree at most \(d-1\)
+in \(Z|_U\), giving the same bound \(M_d(m)\).
+
+To attain \(N+M_d(m)\) we need an odd-dimensional \(W\) as in
+Section~\ref{sec:attain} with \(\dim K_W=m\). For odd \(n\) we have
+\(W=V\). For even \(n\), omitting the second vector of one paired
+plane of \(A\) leaves its first vector in the radical of the
+restriction, giving the required hyperplane \(W\).
+
+In place of the flag on \(K_W\), we start with \(M_d(m)\) independent
+polynomial vectors of degree at most \(d-1\) realizing the maximum
+of Section~\ref{sec:reduction} for \(Z|_{K_W}\). Pairing these vectors
+with \(x|_{K_W}\) and adjoining all \(N\) central coordinates gives
+the required low-degree list. Over the fraction field of the central
+coordinates on \(K_W\) we extend the isotropic span to dimension
+\(s+1\), clearing denominators only in the added vectors. The pencil
+coefficients \(u_{r_W-1},\ldots,u_0\), when present, are orthogonal
+to \(K_W\) for both forms and independent modulo \(K_W\) by
+Lemma~\ref{lem:primitive} applied on \(W\). Pairing the new vectors
+with \(x\) completes the family since \(s+1+r_W=b\). This proves
+\eqref{eq:smaller}.
+
+For even \(n\) and \(\rank A=2\) we have \(m=n-1\) and \(s+1=b\).
+Since \(N+b\) independent elements of a complete bi-involutive algebra
+themselves generate a complete one, \eqref{eq:smaller} identifies
+the two least generating degrees in Theorem~\ref{thm:bi}.
+
+\begin{samepage}
+On eight generators the cubic maximum was \(31\) for frozen rank
+four. For frozen rank two it is \(7+m_3(L_7)\), where the flag and
+completeness give \(24\le m_3(L_7)\le25\). Deciding between \(31\)
+and \(32\) is therefore exactly the single-bracket problem on
+\(L_7\). The fixed-linear-function bound in Section~3 narrows the
+question further: a complete cubic-generated algebra on \(L_7\) would
+have to contain no noncentral affine-linear polynomial, since any such
+polynomial would limit its transcendence degree to
+\(21+3=24\).\nobreak\hfill\(\square\)\par
+\end{samepage}
 
 \section{The centralizer at the regular degree bound}\label{sec:rigidity}
 
-For regular \(A\) the equality case determines a polynomial algebra
-containing the given generators. We describe the full Poisson
-centralizer, taken for the Lie--Poisson bracket alone.
+When \(A\) is regular, the degree estimate also describes the
+Lie--Poisson centralizer. In odd dimension the moving radical line
+already determines the gradient space. In even dimension the generating
+degree bound forces the primitive column \(w\) in
+\eqref{eq:primitive-factor} to have the least possible degree \(b-1\).
+Its lift then determines a constant direction in \(V\).
 
+\begin{samepage}
 \begin{proposition}\label{prop:rigidity}
 Let \(B\) be complete and bi-involutive, with \(A\) regular.
 Write \(k[z]=k[z_{ij}:i<j]\).
@@ -926,100 +1146,135 @@ Every line occurs.
 \end{itemize}
 In both cases the displayed algebra is polynomial and bi-involutive.
 \end{proposition}
+\end{samepage}
 
 \begin{proof}
-As before, \(H\) is maximal isotropic for \(Z\)
-and contains the radical, so \(H^{\perp_Z}=H\). Thus a polynomial \(f\)
-centralizes \(B\) precisely when \(\partial_x f\in H\).
-
-We seek a basis \(w_1,\ldots,w_b\) of \(H\) depending polynomially
-on \(Z\) and satisfying
+Over \(K=k(x,Z)\), the maximal \(Z\)-isotropic space \(H\) contains
+the radical, so \(H^{\perp_Z}=H\). By \eqref{eq:bracket} a polynomial
+\(f\) centralizes \(B\) precisely when \(\partial_x f\in H\).
+To recover the polynomial algebra from this condition we seek a basis
+\(w_1,\ldots,w_b\) of \(H\) with entries in \(k[z]\), saturated in
+the sense that
 \begin{equation}\label{eq:saturated}
  H\cap k[x,z]^n=\sum_{j=1}^b k[x,z]\,w_j .
 \end{equation}
-This suffices. Over \(k(Z)\), complete the independent linear forms
-\(y_j=x(w_j)\) to coordinates on \(V^*\). The gradient condition
-says that \(f\) depends only on the \(y_j\) over this field, by
-characteristic zero. Its partial derivatives in the \(y_j\) are
-the coefficients of its gradient in the given basis, hence are in
-\(k[x,z]\) by \eqref{eq:saturated}. They too depend only on the
-\(y_j\) over \(k(Z)\). By induction on degree in \(x\) they belong
-to \(k[z][y_1,\ldots,y_b]\). This ring is graded by degree in \(x\)
-since each \(y_j\) is linear in \(x\). Applying Euler's formula in the \(y_j\)
-to each homogeneous part of positive degree gives the claim for
-\(f\), since its constant part in \(x\) already lies in \(k[z]\).
-Conversely these generators centralize \(B\) and commute for both
-brackets by the defining property of \(H\).
 
-For odd \(n>1\) the \(u_j\) form the desired basis. The argument of
-Section~\ref{sec:odd} gives a basis after projection. Lifting this
-basis adds \(u_{b-1}\), a constant generator of \(\rad A\).
-Cramer's rule and Lemma~\ref{lem:primitive} give polynomial
-coefficients after projection, and the remaining vector is a polynomial
-multiple of this constant vector. The case \(n=1\) is immediate.
+Over \(k(Z)\) the independent linear forms \(y_j=x(w_j)\) extend to
+a coordinate system on \(V^*\). The gradient condition makes all
+derivatives in the remaining coordinates vanish. In characteristic
+zero this gives \(f\in k(Z)[y_1,\ldots,y_b]\). Saturation removes
+the possible denominators. In fact the coefficients of
+\(\partial_x f\) in our basis are \(\partial f/\partial y_j\),
+so they belong to \(k[x,z]\) by \eqref{eq:saturated} and depend
+only on the \(y_j\) over \(k(Z)\). Induction on the degree in \(x\)
+puts them in \(k[z][y_1,\ldots,y_b]\). Since the \(y_j\) are linear
+in \(x\), Euler's formula in the \(y_j\) recovers every homogeneous
+part of \(f\) of positive \(x\)-degree in the same ring. The constant
+part already belongs to \(k[z]\). Conversely the \(y_j\) centralize
+\(B\) and commute for both brackets by the properties of \(H\).
 
-For even \(n\), choose gradients \(F_i\) of finitely many generators
-of degrees at most \(b\) that together span \(H\). In
-\eqref{eq:factor} write \(D_i=g_i w\). The stacked columns have
-rank \(b\), since \(\rad A=0\). If \(\deg w>b-1\),
-all multipliers would have degree at most \(b-2\), giving rank at
-most \(b-1\). Thus \(\deg w=b-1\).
+For odd \(n>1\), the projected basis of Section~\ref{sec:odd} lifts
+to \(u_0,\ldots,u_{b-2}\). The last coefficient \(u_{b-1}\) is a
+constant generator of \(\rad A\). Cramer's rule and
+Lemma~\ref{lem:primitive} give polynomial coefficients after
+projection, leaving a polynomial multiple of this constant vector.
+This establishes \eqref{eq:saturated}, which is immediate for \(n=1\).
 
-Lift \(w\) to a polynomial vector \(\widetilde w\) of degree \(b-1\).
-Then \(X\widetilde w=(\Pf X)c\) for a constant covector \(c\ne0\),
-by degree and generic invertibility. Multiplying by the skew adjugate
-and cancelling gives \(\widetilde w=C(X)c\). Set \(v=A^{-1}c\).
-In \(S\), where \(Z=X-tA\), we have
+For \(n=2b\), finitely many gradients \(F_i\) of generators of
+degrees at most \(b\) span \(H\). Since \(A\) is invertible, the
+map \(\Phi\) in \eqref{eq:phi} is injective and the \(\Phi(F_i)\)
+span \(b\) dimensions. In particular some \(D_i\) survives in \(S\),
+so the factorization \eqref{eq:primitive-factor} applies. If
+\(\deg w>b-1\), the multipliers would have representatives of
+degree at most \(b-2\), allowing at most \(b-1\) independent images.
+Lemma~\ref{lem:pf-ring} now forces \(\deg w=b-1\).
+
+For a polynomial lift \(\widetilde w\) of degree \(b-1\),
+\(X\widetilde w\) is divisible by \(\Pf X\) and has degree at most
+\(b\). Generic invertibility gives
 \[
- C(X)A T^j v=(-t)^j C(X)A v=(-t)^j w,
+ X\widetilde w=(\Pf X)c,\qquad \widetilde w=C(X)c
 \]
-since \(C(X)X=0\) there. For any polynomial vector \(F\in H\),
-the column \(C(X)A F(x,X-tA)\) is a multiple of \(w\) over the
-fraction field, by adjoining this column to the matrix in
-\eqref{eq:factor} and applying the same vanishing of minors.
-Primitivity of \(w\) makes the multiplier polynomial. In the variables \(x,Z,t\) reduce it modulo
-\(\Pf(Z+tA)\) to \(\sum_{j=0}^{b-1} h_j(x,Z)(-t)^j\), possible
-because the leading coefficient \(\Pf A\) is a nonzero constant.
-Evaluating at every root and using the zero common kernel of the
-stacked maps gives
+for a nonzero constant covector \(c\), the second equality following
+by multiplication by \(C(X)\). With \(v=A^{-1}c\), the identity
+\(C(X)X=0\) in \(S\) gives \(C(X)AT=-tC(X)A\), since \(AT=Z=X-tA\).
+It follows that
 \[
- F=\sum_{j=0}^{b-1}h_j(x,Z)T^j v .
+ C(X)AT^jv=(-t)^j C(X)Av=(-t)^j w\quad\text{in }S.
 \]
-Applying this first to the spanning gradients proves that the powers
-on \(v\) form a basis of \(H\), and the general identity gives
-\eqref{eq:saturated}. The degree-one part of the centralizer modulo
-central coordinates recovers \(kv\), proving uniqueness.
 
-Finally, for any \(v\ne0\), the powers on \(v\) are mutually
-orthogonal for both forms since \(T\) is self-adjoint for \(A\) and
-\(Z=AT\). Choose a symplectic basis in which \(v\) is the sum of
-the first vectors in the \(b\) pairs. This is possible since every
-nonzero vector extends to a symplectic basis. Taking \(T\) scalar
-on each pair with distinct scalars gives independence by the
-Vandermonde determinant. Thus each line yields a complete family in
-degrees at most \(b\), whose centralizer is the stated algebra by
-the result just proved and its degree-one part.
+For any polynomial vector \(F\in H\), the first-variation argument
+following \eqref{eq:factor} applies unchanged after adjoining the column
+\(C(X)AF(x,X-tA)\). All \(2\times2\) minors still vanish, so this column
+is a multiple of \(w\) in \(S\) by primitivity. Since the leading
+coefficient \(\Pf A\) of \(P(t)\) is a unit, division by \(P\) gives
+a representative \(\sum_{j=0}^{b-1}h_j(x,Z)(-t)^j\) of the multiplier
+with polynomial coefficients. Hence
+\[
+ \Phi(F)=\Phi\Bigl(\sum_{j=0}^{b-1}h_j(x,Z)T^jv\Bigr).
+\]
+By injectivity, \(F\) is a polynomial combination of the \(T^jv\).
+In particular their span contains the generating gradients and hence
+all of \(H\). Since there are \(b=\dim H\) such vectors, they form a
+basis, and the formula for arbitrary \(F\) proves \eqref{eq:saturated}.
+The generators \(x(T^jv)\) are homogeneous of
+degree \(j+1\), so the degree-one part of the centralizer modulo the
+central coordinates recovers exactly \(kv\).
+
+To realize a prescribed line \(kv\), it suffices to verify that
+\(v,Tv,\ldots,T^{b-1}v\) are mutually orthogonal for both forms
+and generically independent. Self-adjointness of \(T\) for \(A\)
+gives \(A(T^iv,T^jv)=A(v,T^{i+j}v)=0\) by skewness, and \(Z=AT\)
+gives the other pairing. In a symplectic basis we may arrange that
+\(v\) is the sum of the first vectors in the \(b\) pairs, since any
+nonzero vector extends to a symplectic basis. Specializing \(T\) to
+distinct scalar operators on the pairs gives independence by the
+Vandermonde determinant. The resulting family is complete, generated
+in degrees at most \(b\), and its degree-one member \(x(v)\) identifies
+the line in the centralizer just described.
 \end{proof}
 
-\paragraph{Relation to maximality of shifts.}
-For odd \(n\ge3\) the regular case also follows over an algebraically
-closed field from Panyushev and Yakimova \cite[Theorem~3.2]{PY}.
-Indeed \(L_n\) is algebraic, with unipotent group law
-\(u\cdot v=u+v+\tfrac12[u,v]\). The \(N+1\) Casimirs above have
-degree sum \(N+b\), and the singular set has codimension at least
-three by the rank count in Lemma~\ref{lem:primitive}. Their shifts in
-direction \((0,A)\) thus generate a maximal Poisson-commutative
-algebra. The radical argument of Section~\ref{sec:odd} puts every
-\(x\)-gradient of a shift in \(H\), so maximality identifies the
-centralizer. The degrees of the homogeneous free generators then
-give the bound in Theorem~\ref{thm:bi}.
+For odd \(n\ge3\) and regular \(A\), the maximality theorem for
+argument shifts gives a second proof over an algebraically closed
+field. To apply it we need the full polynomial Poisson center.
+A polynomial \(f\) is central precisely when \(\partial_x f\) lies in
+the radical line of \(Z\) over \(K\), spanned by \(R=R_V(Z)\).
+The entries of \(R\) have no common nonconstant factor. For each
+\(i\), the nonzero Pfaffian \(R_i\) omits every variable with index
+\(i\), so a common divisor is independent of all the \(z_{ij}\).
+Thus a polynomial gradient proportional to \(R\) is a polynomial
+multiple of \(R\). The saturation argument following
+\eqref{eq:saturated} now gives, for this single column,
+\[
+ S(L_n)^{L_n}=k[z][x(R)] .
+\]
+
+These \(N+1\) independent generators have degree sum \(N+b\).
+The Lie algebra \(L_n\) is algebraic, with unipotent group law
+\(u\cdot v=u+v+\tfrac12[u,v]\), and the singular set has codimension
+at least three by the rank count in Lemma~\ref{lem:primitive}.
+By the theorem of Panyushev and Yakimova \cite[Theorem~3.2]{PY},
+shifting these Casimirs in direction \((0,A)\) therefore gives a
+maximal Poisson-commutative algebra. By Section~\ref{sec:odd} the
+\(x\)-gradients of the shifts lie in \(H\), so the shift algebra
+lies in the centralizer of \(B\). The centralizer is itself
+Poisson-commutative since all its \(x\)-gradients lie in \(H\).
+Maximality now gives equality. Beyond \(k[z]\) the shift algebra
+has one homogeneous free generator of each degree \(1,\ldots,b\).
+Only the generators of degree at most \(d\) can occur in an element
+of degree at most \(d\), giving the regular odd bound in
+Theorem~\ref{thm:bi}.
 
 \section{A fourteen-dimensional quotient}\label{sec:quot}
 
-The rank-two argument survives a central relation of rank four.
-The relation can create a second independent map on the
-four-dimensional complement in \eqref{eq:split}. We show that such
-a pair leaves no room for a third independent map preserving isotropy.
+The example on \(L_5\) survives one linear relation among the
+central coordinates. A relation of rank four leaves enough simple
+forms to recover the common row of Proposition~\ref{prop:plane}.
+What changes is the last step of that proof. In \eqref{eq:split}
+the form \(\zeta\) no longer varies freely, and two independent maps
+\(Q_F\) can coexist on the four-dimensional complement. Their
+supporting three-spaces meet in a plane. We shall use this plane
+to exclude a third independent value.
 
 \begin{theorem}\label{thm:quot}
 Let \(\dim V=5\), let \(\beta\in\Lambda^2 V\) have rank four as an
@@ -1032,201 +1287,233 @@ Then \(\dim\mathfrak g=14\), \(\ind\mathfrak g=10\), and
 \end{theorem}
 
 \begin{proof}
-Take \(\beta=e_1\wedge e_2+e_3\wedge e_4\). The central coordinates
-now parametrize the hyperplane
-\(D=\{Z\in\forms:Z(\beta)=0\}\). The form
-\(\eps^{12}-\eps^{34}\) has rank four in \(D\), giving the stated
-index. At this point the minor in Section~\ref{sec:attain}, now with
-nine independent central coordinates, is \(1\). This gives all lower
-bounds. No nonzero simple bivector belongs to \(k\beta\), so two
-constant vectors pairing to zero under all \(Z\in D\) are dependent.
-This proves the linear bound.
+In a basis adapted to the rank-four relation we have
+\(\beta=e_1\wedge e_2+e_3\wedge e_4\). The nine independent central
+coordinates parametrize the hyperplane
+\(D_\beta=\{Z\in\forms:Z(\beta)=0\}\).
+The form \(\eps^{12}-\eps^{34}\) has rank four in \(D_\beta\),
+giving index \(9+1=10\). At this form the minor
+\(-z_{12}R_5(Z)\) from Section~\ref{sec:attain} equals \(1\), so
+\eqref{eq:family} gives all three lower bounds with the nine central
+coordinates. Since \(k\beta\) contains no nonzero simple bivector,
+two constant vectors pairing to zero for all \(Z\in D_\beta\) are
+dependent. This gives the linear upper bound.
 
-Suppose the quadratic bound fails. Section~\ref{sec:reduction}
-applies with \(D\) in place of \(\forms\), giving a three-dimensional
-space \(\mathcal F\) of isotropic linear maps \(F:D\to V\) with
-independent values at some point. We first justify the common row
-argument on the restricted set of simple forms.
+If the quadratic upper bound failed, the common homogenization of
+Section~\ref{sec:reduction} on \(D_\beta\) would give a three-dimensional
+isotropic space \(\mathcal F\) of linear maps \(F:D_\beta\to V\)
+with independent values at some point. The first difficulty in
+recovering the direction \(v\) of Proposition~\ref{prop:plane} is
+that the two covectors defining a simple form can no longer vary
+independently.
 
 \paragraph{The restricted row.}
-The forms \(a\wedge c\) with \(\beta(a,c)=0\) span \(D\). Indeed all
-coordinate wedges except \(\eps^{12},\eps^{34}\) are available, and
+On simple forms the relation becomes \(\beta(a,c)=0\).
+These \(a\wedge c\) span \(D_\beta\), since all coordinate wedges
+except \(\eps^{12},\eps^{34}\) are available and
 \((\eps^1+\eps^3)\wedge(\eps^2-\eps^4)\) supplies their difference.
-The bigraded ring
+To separate the two degrees as before, we need unique factorization in
 \[
- R=k[a,c]/(\beta(a,c))
+ R=k[a,c]/(\beta(a,c)).
 \]
-is factorial. A bilinear form of rank at least two is irreducible,
-since a factorization would separate its two groups of variables.
-This applies also after setting \(a_1=0\), so \(a_1\) is prime.
-After inverting it we can solve for \(c_2\) and the ring is a Laurent
-polynomial ring. The prime-element argument in
-Lemma~\ref{lem:pf-ring} proves the assertion. The same chart shows
-that identities on the \(k\)-points hold in \(R\).
+A bilinear form of rank at least two is irreducible, since any
+factorization would separate the two sets of variables. This applies
+to \(\beta(a,c)\) even after setting \(a_1=0\), so \(R\) is a domain
+and \(a_1\) is prime. Inverting \(a_1\) lets us solve for \(c_2\),
+giving a Laurent polynomial ring. The prime-element argument of
+Lemma~\ref{lem:pf-ring} gives unique factorization in \(R\).
+The same chart shows that identities on the \(k\)-points hold in \(R\).
 
-At a common radical value, \eqref{eq:derivative} now holds for
-\(Y\in D\), which still forces dependence since \(k\beta\) contains
-no nonzero simple bivector. The proof of Lemma~\ref{lem:invisible}
-therefore works in \(R\). In detail, the gcd of the entries of a
-nonzero invisible map on \(a\wedge c\) has equal bidegrees by
-interchange. Bidegree \((1,1)\) would leave a fixed nonzero vector
-annihilated by \(a\), impossible since no nonzero polynomial in \(a\)
-alone vanishes in \(R\). Thus any second invisible map is a constant
-multiple, by primitivity and spanning. For a basis of \(\mathcal F\)
-the two rows of Proposition~\ref{prop:plane} again have a common
-primitive row of bidegree \((1,1)\), since a constant row would give
-two independent invisible maps. We obtain \(v\ne0\) such that
-\(a(F(a\wedge c))\) is divisible by \(a(v)\) in \(R\) for every \(F\).
+At a common radical value, \eqref{eq:derivative} is available only
+for \(Y\in D_\beta\). This still forces dependence, since the wedge
+of the values belongs to \(k\beta\). For a nonzero invisible map,
+interchange of \(a,c\) again makes the two degrees of the greatest
+common divisor equal. Bidegree \((1,1)\) would leave a fixed nonzero
+vector annihilated by \(a\), impossible since \(k[a]\) embeds in
+\(R\). Primitivity and spanning now give the conclusion of
+Lemma~\ref{lem:invisible}. In particular the common primitive row
+for a basis of \(\mathcal F\) cannot be constant, as this would give
+two independent invisible maps. As in Proposition~\ref{prop:plane}
+its bidegree is \((1,1)\), and there is a fixed \(v\ne0\) such that
+\(a(v)\) divides \(a(F(a\wedge c))\) in \(R\) for every \(F\).
 
-Split \(V=kv\oplus U\) and write \(\beta=v\wedge u+B\) with
-\(u\in U\), \(0\ne B\in\Lambda^2 U\). Use \(Z=\theta\wedge\eta+\zeta\)
-as in \eqref{eq:split}, so \(D\) is given by
+In the splitting \(V=kv\oplus U\), the decomposition
+\(\beta=v\wedge u+B\) has \(u\in U\) and \(0\ne B\in\Lambda^2 U\),
+since \(v\wedge u\) alone has rank at most two. For
+\(Z=\theta\wedge\eta+\zeta\) as in \eqref{eq:split}, the equation
+of \(D_\beta\) becomes
 \begin{equation}\label{eq:hyper}
  \zeta(B)=-\eta(u).
 \end{equation}
-Extend each \(F\) linearly to all forms. Lifting the divisibility
-in \(R\) to the polynomial ring gives
+For any linear extension of \(F\) to all forms, lifting the
+divisibility to \(k[a,c]\) gives
 \[
- a(F(a\wedge c))=a(v)h(a,c)+\beta(a,c)a(w),
+ a(F(a\wedge c))=a(v)h(a,c)+\beta(a,c)a(w)
 \]
-where \(w\in V\) since the last multiplier has bidegree \((1,0)\).
-Subtract \(Z(\beta)w\) from the extension. It now satisfies
-\eqref{eq:row} without restriction on the simple form.
-Consequently on \(D\)
+for some \(w\in V\), since the last multiplier has bidegree \((1,0)\).
+Subtracting \(Z(\beta)w\) from the extension restores \eqref{eq:row}
+on \emph{every} simple form without changing \(F\) on \(D_\beta\).
+Making this adjustment on a basis and extending linearly gives on
+\(D_\beta\)
 \begin{equation}\label{eq:qsplit}
  F(Z)=h_F(Z)v+P_F\eta+Q_F\zeta,\qquad
  Q_F\zeta=\iota_\zeta T_F,\quad T_F\in\Lambda^3 U,
 \end{equation}
-where \(P_F\) is skew. Indeed the argument of \eqref{eq:split}
-puts \(Q_F(a\wedge c)\) in the radical on \(U\), so
+where \(P_F\) is skew. In fact \eqref{eq:row} puts
+\(Q_F(a\wedge c)\) in the radical on \(U\), so the trilinear form
 \((a,c,d)\mapsto d(Q_F(a\wedge c))\) is alternating.
-Perform the adjustment on a basis and extend by linearity.
 
 \paragraph{The four-dimensional complement.}
-If \(F\mapsto T_F\) has rank at most one, its kernel has dimension
-at least two. For two members of the kernel, isotropy gives
-\(\zeta(P_F\eta,P_G\eta)=0\) subject to \eqref{eq:hyper}.
-At fixed \(\eta\) their wedge lies in \(kB\). If \(B\) has rank
-four the wedge must vanish. Otherwise \(u\ne0\) since \(\beta\)
-has rank four, so for generic \(\eta\) the affine hyperplane
-\eqref{eq:hyper} spans all forms on \(U\), with the same conclusion.
-As in Proposition~\ref{prop:plane}, some nonzero member is \(h_F v\).
-Pairing with it gives \(\eta(Q_G\zeta)=0\) on \(D\) for every \(G\).
-Taking differences in \(\zeta\) at each \(\eta\) shows that \(Q_G\)
-vanishes on \(B^\perp=\{\zeta:\zeta(B)=0\}\).
-Every nonzero trivector in dimension four is simple, being the
+We claim that \(F\mapsto T_F\) has rank two, with image determined
+by \(B\). Every nonzero trivector on \(U\) is simple, being the
 contraction of a volume multivector by a covector. Its contraction
-map on two-forms has rank three, so all \(T_G=0\). The same argument for the
-\(P_F\) then bounds the value space by two, a contradiction.
+map on two-forms therefore has rank three.
 
-Suppose instead that two trivectors are independent. Their supporting
-three-spaces meet in a plane, so we can write them as
-\(p\wedge q\wedge a,\ p\wedge q\wedge c\) in a basis \(p,q,a,c\)
-of \(U\). Write \(E=\langle p,q\rangle\) and put
+When \(T_F=T_G=0\), skewness of \(P_F,P_G\) reduces isotropy to
+\(\zeta(P_F\eta,P_G\eta)=0\) subject to \eqref{eq:hyper}. At fixed
+\(\eta\) the differences of admissible forms \(\zeta\) fill the
+hyperplane \(B^\perp=\{\xi:\xi(B)=0\}\). Hence
+\(P_F\eta\wedge P_G\eta\in kB\), forcing the wedge to vanish if
+\(B\) has rank four. Otherwise \(u\ne0\) by the rank of \(\beta\).
+For generic \(\eta\) the affine hyperplane \eqref{eq:hyper} then
+spans all forms on \(U\), so the wedge again vanishes identically.
+As in Section~\ref{sec:ranktwo}, the \(P_F\) on the kernel of
+\(F\mapsto T_F\) span at most a line.
+
+If that kernel had dimension at least two, some nonzero member would
+be \(h_Fv\). Any such member would give \(\eta(Q_G\zeta)=0\) on
+\(D_\beta\) for every \(G\), by cancellation of \(h_F\).
+Taking differences again gives \(\eta(Q_G\xi)=0\) for every
+\(\eta\) and every \(\xi\in B^\perp\). A contraction of rank three
+cannot vanish on a hyperplane, so all \(T_G\) would vanish and the
+values would span at most a plane. This excludes both a kernel of
+dimension at least two and any nonzero member of the form \(h_Fv\).
+
+Two independent trivectors therefore occur. Their supporting
+three-spaces meet in a plane \(E=\langle p,q\rangle\), so the
+trivectors can be written \(p\wedge q\wedge u_1\) and
+\(p\wedge q\wedge u_2\) in a basis \(p,q,u_1,u_2\) of \(U\).
+For \(y=u_1,u_2\) the contraction
 \[
- Q_y\zeta=\zeta(p,q)y+\zeta(q,y)p+\zeta(y,p)q\qquad(y=a,c).
+ Q_y\zeta=\zeta(p,q)y+\zeta(q,y)p+\zeta(y,p)q
 \]
-This is the contraction in \eqref{eq:qsplit}. Direct expansion gives
+has the same form as \(G_j\) in Section~\ref{sec:ranktwo}.
+In this ordered basis the calculation there gives
 \[
- \zeta(Q_a\zeta,Q_c\zeta)
-   =\zeta(p,q)\,\Pf_{p,q,a,c}(\zeta),
+ \zeta(Q_{u_1}\zeta,Q_{u_2}\zeta)
+ =\zeta(p,q)\,\Pf_{p,q,u_1,u_2}(\zeta).
 \]
-where the Pfaffian is taken in that order. At \(\eta=0\) this product
-vanishes on \(B^\perp\). The Pfaffian is irreducible, so
-\(kB=\Lambda^2 E\). Pairing any other independent trivector with
-one of the first two gives the same plane. Thus all the trivectors
-belong to \(\Lambda^2 E\wedge U\), of dimension two.
-Rescale the basis so that \(B=p\wedge q\), and choose maps \(F_a,F_c\)
-with the indicated trivectors and a nonzero \(F_0\) in the kernel.
-Write the corresponding coefficients as \(h_y,P_y\) for \(y=a,c,0\).
+At \(\eta=0\) isotropy makes this product vanish on \(B^\perp\).
+Since the Pfaffian is irreducible, the linear polynomial \(\zeta(B)\)
+must divide the other factor \(\zeta(p,q)\).
+Thus \(kB=\Lambda^2E\). Pairing any further independent trivector
+with one of the first two gives the same plane, so the image of
+\(F\mapsto T_F\) is exactly \(\Lambda^2E\wedge U\), of dimension two.
+
+After rescaling we may take \(B=p\wedge q\). The two contractions
+really can occur together. For example, if
+\(\beta=v\wedge u_1+p\wedge q\), the two maps
+\[
+ Q_{u_1}\zeta,\qquad Q_{u_2}\zeta+\eta(u_1)u_2-\eta(u_2)u_1
+\]
+are isotropic on \(D_\beta\). The relation \(\zeta(p,q)=-\eta(u_1)\)
+puts the second value in \(E+ku_1\), where the first is radical.
+At \(\eta=0\) their values generically span \(E\).
 
 \paragraph{The mixed terms.}
-Fix an arbitrary \(\eta\) and vary \(\zeta\) by \(t\xi\) with \(\xi\in B^\perp\).
-The quadratic coefficient in the pairing of \(F_0,F_y\) gives
-\[
- h_0(0,\xi)\eta(Q_y\xi)+\xi(P_0\eta,Q_y\xi)=0
- \qquad(y=a,c).
-\]
-For generic \(\xi\) the two \(Q_y\xi\) span \(E\), since the mixed
-two-by-two block can be invertible. Hence the identity holds with
-\(Q_y\xi\) replaced by either \(p\) or \(q\), for every \(\xi\)
-by polynomiality. Taking \(\eta(p)\ne0\) and setting \(\xi(-,p)=0\)
-shows that the linear form
-\(h_0(0,\xi)\) involves only \(\xi(p,a),\xi(p,c)\). Using \(q\)
-instead shows that it is zero. It follows that \(P_0\eta\in E\)
-for every \(\eta\). By skewness, \(P_0\) is a scalar multiple of
-\(\eta\mapsto w=\eta(p)q-\eta(q)p\). The scalar is nonzero,
-since a nonzero member \(h_0 v\) was already ruled out by pairing.
-Normalize it to one and write \(h_0=h_0(\eta)\).
+For \(y=u_1,u_2\) let \(F_y\) have trivector \(p\wedge q\wedge y\),
+and let \(F_0\ne0\) span the kernel of \(F\mapsto T_F\).
+We use the corresponding subscripts in \eqref{eq:qsplit}.
+The pairings with \(F_0\) will isolate the Pfaffian term in the
+pairing of \(F_{u_1},F_{u_2}\).
 
-Now \(\zeta(w,Q_y\zeta)=0\) since \(Q_y\zeta\) is radical on
-\(E+ky\), and \(\eta(Q_y\zeta)=\zeta(w,y)+\eta(y)\zeta(p,q)\).
-Pairing \(F_0,F_y\) and using the affine spanning argument for
-\(\eta(u)\ne0\) gives the bivector identity
+Varying \(\zeta\) by \(t\xi\) with \(\xi\in B^\perp\) preserves
+\eqref{eq:hyper}. The coefficient of \(t^2\) in the pairing of
+\(F_0,F_y\) gives
 \[
- w\wedge(P_y\eta+h_0(\eta)y)+h_0(\eta)\eta(y)\,p\wedge q=0
+ h_0(0,\xi)\eta(e)+\xi(P_0\eta,e)=0
+ \qquad\text{for } e=Q_y\xi .
 \]
-for all \(\eta\). Thus \(h_0\) vanishes on \(E^\perp\subset U^*\)
-by setting \(w=0\) and using both \(y=a,c\).
-For \(w\ne0\) the identity gives \(P_y\eta+h_0(\eta)y\in E\),
-hence this holds everywhere. In particular \(P_y\eta\in E\)
-when \(\eta\) kills \(E\).
+For generic \(\xi\in B^\perp\) the block pairing \(E\) with
+\(\langle u_1,u_2\rangle\) is invertible, so the two \(Q_y\xi\) span
+\(E\). By linearity in \(e\) and polynomiality in \(\xi\), the identity
+holds for all \(e\in E,\ \xi\in B^\perp\). For each \(\eta\), a nonzero
+\(e\in E\cap\ker\eta\) now gives \(P_0\eta\wedge e\in kB=\Lambda^2E\),
+whence \(P_0\eta\in E\). The second term therefore vanishes identically,
+and taking \(\eta(e)\ne0\) gives \(h_0(0,\xi)=0\). On \(D_\beta\) we may
+write \(h_0=h_0(\eta)\). Since \(P_0\) is skew with image in \(E\)
+and \(F_0\) cannot be \(h_0v\), rescaling \(F_0\) gives
+\[
+ P_0\eta=w=\eta(p)q-\eta(q)p .
+\]
 
-Finally \(u\notin E\) by the rank of \(\beta\). Fix \(\eta\)
-annihilating \(E\) with \(\eta(u)\ne0\). The pairing of \(F_a,F_c\)
-on \eqref{eq:hyper} is the sum of
-\(\zeta(p,q)\Pf_{p,q,a,c}(\zeta)\) and terms at most linear in the
-free entries of \(\zeta\). Indeed the mixed pairings of \(P_y\eta\)
-with either contraction vanish, and
-\(\eta(Q_y\zeta)=\eta(y)\zeta(p,q)\) is constant on this slice.
-But \(\zeta(p,q)=-\eta(u)\ne0\) and the Pfaffian has a nonzero
-quadratic part in the mixed block. This contradicts isotropy.
+Since \(Q_y\zeta\) is radical on \(E+ky\), the term
+\(\zeta(w,Q_y\zeta)\) vanishes. Subtracting the pairing of
+\(F_0,F_y\) at \(\zeta\) from that at \(\zeta+\xi\) and using
+\(\eta(Q_y\xi)=\xi(w,y)\) gives
+\[
+ \xi\bigl(w,P_y\eta+h_0(\eta)y\bigr)=0
+ \qquad(\xi\in B^\perp).
+\]
+For \(w\ne0\) the same wedge argument puts \(P_y\eta+h_0(\eta)y\)
+in \(E\), and polynomiality extends the inclusion to every \(\eta\).
+If \(\eta\in E^\perp\), applying \(\eta\) and using skewness gives
+\(h_0(\eta)\eta(y)=0\). Since \(u_1,u_2\) project to a basis of
+\(U/E\), the two choices of \(y\) force \(h_0(\eta)=0\) and hence
+\(P_y\eta\in E\) on \(E^\perp\).
+
+Now \(u\notin E\) since \(\beta=v\wedge u+p\wedge q\) has rank four.
+For fixed \(\eta\in E^\perp\) with \(\eta(u)\ne0\), each \(P_y\eta\)
+pairs to zero with both contractions, and
+\(\eta(Q_y\zeta)=\eta(y)\zeta(p,q)\) is constant. All terms in the
+pairing of \(F_{u_1},F_{u_2}\) have degree at most one in the free
+entries of \(\zeta\) except
+\(\zeta(p,q)\Pf_{p,q,u_1,u_2}(\zeta)\).
+Since \(\zeta(p,q)=-\eta(u)\), the quadratic part is \(\eta(u)\)
+times the determinant of the free mixed block, contradicting isotropy.
 \end{proof}
-
-The third map is essential in the last argument. For example, take
-\(\beta=v\wedge a+p\wedge q\). The two maps
-\(Q_a\zeta\) and \(Q_c\zeta+\eta(a)c-\eta(c)a\) are isotropic on
-\(D\). Indeed \(\zeta(p,q)=-\eta(a)\) puts the second vector in
-\(E+ka\), where the first is radical. Their values generically span
-\(E\) on the slice \(\eta=0\).
 
 \appendix
 \renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
 \section{Cubic two-forms in dimension five}\label{sec:cubic}
 
-There is another way to see the obstruction for \(L_5\).
-Here we classify the cubics satisfying the exterior identities forced
-by an isotropic triple. The classification uses neither
-Lemma~\ref{lem:invisible} nor Proposition~\ref{prop:plane}.
+In dimension five the span of three independent vectors is the
+kernel of a decomposable two-form. For a hypothetical isotropic triple
+with independent values, the volume form makes this two-form a cubic
+in \(Z\). Classifying the possible cubics will give a second proof of
+the obstruction on \(L_5\), independent of Lemma~\ref{lem:invisible}
+and Proposition~\ref{prop:plane}.
 
-Let \(n=5\), with \(R,\Omega\) as in \eqref{eq:family}.
-Suppose three linear maps \(F_i:\forms\to V\) are pairwise isotropic.
-Set
+With \(R,\Omega\) as in \eqref{eq:family}, three pairwise isotropic
+linear maps \(F_i:\forms\to V\) determine the cubic
 \begin{equation}\label{eq:volume}
  D(Z)(u,v)=\Omega(F_1(Z),F_2(Z),F_3(Z),u,v).
 \end{equation}
-At a dependent triple \(D(Z)=0\). Otherwise let \(H(Z)\) be the span
-of the values. Completing them to a basis shows that \(D(Z)\) is a
-multiple of the wedge of the last two dual covectors. Thus
-\(\ker D(Z)=H(Z)\), and only the restriction of \(Z\) to \(H(Z)\)
-contributes to \(Z\wedge D(Z)\). Consequently
+Where the values are dependent, \(D(Z)=0\). Elsewhere they span
+a three-space \(H(Z)\). Completing them to a basis displays \(D(Z)\)
+as a multiple of the wedge of the last two dual covectors.
+Its kernel is \(H(Z)\), and only the restriction of \(Z\) to \(H(Z)\)
+contributes to \(Z\wedge D(Z)\). Isotropy and decomposability give,
+respectively,
 \begin{equation}\label{eq:two}
  Z\wedge D(Z)=0,\qquad D(Z)\wedge D(Z)=0 .
 \end{equation}
-Also \(D\) vanishes in ranks zero and two. Otherwise at rank two the
-three-space \(H(Z)\) would meet the radical in at least a plane.
-Take two constant linear combinations of the \(F_i\) giving
-independent radical values there. Equation~\eqref{eq:derivative}
-would force every \(Y\) to pair these values to zero.
+At rank two the image of \(H(Z)\) modulo \(\rad Z\) could have
+dimension at most one. If \(D(Z)\ne0\) there, two constant linear
+combinations of the \(F_i\) would have independent radical values.
+Varying \(Z\) as in \eqref{eq:derivative} would then force every
+\(Y\) to pair these values to zero. Hence \(D\) vanishes at rank
+two as well as at zero.
 
-Let \(\cD\) be the vector space of homogeneous cubic maps
-\(D:\forms\to\forms\) satisfying the two linear conditions
+We separate the linear conditions from the square identity.
+Let \(\cD\) be the space of homogeneous cubic maps
+\(D:\forms\to\forms\) satisfying
 \begin{equation}\label{eq:linear}
  D(Z)=0\ \text{if }\rank Z\le2,\qquad Z\wedge D(Z)=0\ \text{for all }Z.
 \end{equation}
-The other identity \(D\wedge D=0\) will single out the cubics with
-a fixed vector in their kernels. Write \(\cT\) for the space of
-alternating bilinear maps \(T:V\times V\to V\) such that the map
+The square identity distinguishes the cubics with a common nonzero
+kernel vector. To describe them, let \(\cT\) be the space of
+alternating bilinear maps \(T:V\times V\to V\) for which
 \(T_r:y\mapsto T(r,y)\) has trace zero for every \(r\).
 
 \begin{proposition}\label{prop:lift}
@@ -1244,13 +1531,24 @@ A nonzero \(D_T\) satisfies \(D_T(Z)\wedge D_T(Z)=0\) for every
 for a nonzero \(v\in V\) and an alternating form \(\beta\).
 \end{proposition}
 
+The linear conditions alone allow tensors with larger image.
+For example, the alternating tensor given by \(T(e_5,e_1)=e_1\),
+\(T(e_5,e_2)=-e_2\) and zero on all other unordered basis pairs
+has \(\tr T_r=0\) for every \(r\). At \(Z=\eps^{13}+\eps^{24}\)
+we have \(R(Z)=-e_5\) and \(D_T(Z)=-\eps^{13}+\eps^{24}\).
+Its exterior square is \(2\eps^1\wedge\eps^2\wedge\eps^3\wedge\eps^4\),
+so this member of \(\cD\) cannot arise from \eqref{eq:volume}.
+
 \subsection{Restriction to a four-dimensional quotient}\label{sec:quotient}
 
-\paragraph{Pfaffian division.}
-Fix \(r\ne0\), let \(W_r=V/kr\), and view \(E_r=\Lambda^2 W_r^*\)
-as the subspace of forms on \(V\) killing \(r\). The four-form
-\(\omega_r=\iota_r\Omega\) descends to a volume form on \(W_r\). Define
-\(p_r\) by
+To prove Proposition~\ref{prop:lift} we first recover a linear
+operator from the cubic. Among the forms killing a fixed \(r\ne0\),
+those of rank at most two form a single quadric. Its defining
+Pfaffian will account for two of the three degrees.
+
+Let \(W_r=V/kr\) and \(E_r=\Lambda^2 W_r^*\), viewed
+as a subspace of \(\forms\). The four-form \(\omega_r=\iota_r\Omega\)
+descends to a volume form on \(W_r\), with Pfaffian \(p_r\) given by
 \begin{equation}\label{eq:pr}
  \tfrac12 Z\wedge Z=p_r(Z)\omega_r,\qquad
  R(Z)=p_r(Z)r\qquad (Z\in E_r).
@@ -1260,247 +1558,173 @@ in positions \(12,13,14,23,24,34\), the polynomial \(p_r\) is
 \(q=af-be+cd\) divided by the volume coefficient of \(\omega_r\).
 Its zeros are exactly the forms of rank at most two.
 
-Every component \(g\) of \(D|_{E_r}\) is divisible by \(q\). Invert
-\(a\) and divide in \(f\) by the monic polynomial \(q/a\). The remainder
-vanishes after setting \(f=(be-cd)/a\) for all \(a\ne0\), so it vanishes
-identically after clearing denominators. We get \(a^m g=q h\) with
-\(h\) polynomial. If \(m>0\), setting \(a=0\) gives
-\((-be+cd)h|_{a=0}=0\) in a polynomial domain. Thus \(a\) divides
-\(h\). Repeated cancellation proves the assertion. Homogeneity now
-yields a unique linear map \(M_r\) such that
+For \(D\in\cD\), each component \(g\) of \(D|_{E_r}\) vanishes
+on \(q=0\). After inverting \(a\), the remainder on division in
+\(f\) by \(q/a\) is the value at \(f=(be-cd)/a\). It vanishes
+identically because \(k\) is infinite. Hence \(q\) divides \(a^m g\)
+for some \(m\), and coprimality of \(a,q\) gives \(q\mid g\).
+By homogeneity there is a unique linear map \(M_r\) such that
 \begin{equation}\label{eq:division}
  D(Z)=p_r(Z)M_r Z\qquad(Z\in E_r).
 \end{equation}
-If the restriction is zero, this gives \(M_r=0\).
+In fact \(M_r\) takes values in \(E_r\). Inserting \(r\) into
+\(Z\wedge D(Z)=0\) gives \(Z\wedge\iota_r D(Z)=0\), where
+\(\iota_r D(Z)\) descends to \(W_r\). When \(p_r(Z)\ne0\), wedging
+with \(Z\) is injective on one-forms there. In a paired basis with
+\(Z=\eps^{12}+\eps^{34}\) the four basis covectors give four distinct
+basis triples up to sign. Thus \(\iota_r M_r Z=0\) on this open set
+and hence everywhere.
 
-In fact the values of \(M_r\) lie in \(E_r\). At \(p_r(Z)\ne0\),
-inserting \(r\) into \(Z\wedge D(Z)=0\) gives
-\(Z\wedge\iota_r D(Z)=0\). The one-form \(\iota_r D(Z)\) descends
-to \(W_r\). There wedging a one-form with \(Z\) is injective, since
-for \(Z=\eps^{12}+\eps^{34}\) in a paired basis the four basis
-covectors give four distinct basis triples up to sign. This proves
-\(\iota_r M_r Z=0\) where \(p_r\ne0\) and hence everywhere.
-
-\paragraph{Recovering a trace-zero endomorphism.}
-The pairing \(\pair{X}{Y}\omega_r=X\wedge Y\) on \(E_r\) is symmetric
-and nondegenerate. Each basis two-form pairs nontrivially with exactly
-its complementary one. Cancelling \(p_r\) gives
-\(\pair{Z}{M_r Z}=0\). Polarization shows that \(M_r\) is skew for the
-pairing.
-
-For \(B\in\End(W_r)\) define
+The symmetric pairing \(\pair{X}{Y}\omega_r=X\wedge Y\) on \(E_r\)
+is nondegenerate, since each basis two-form pairs with its complement.
+Cancelling \(p_r\) gives \(\pair{Z}{M_r Z}=0\), so polarization
+makes \(M_r\) skew for this pairing. In dimension four such operators
+come from trace-zero endomorphisms of \(W_r\). The action of
+\(B\in\End(W_r)\) is
 \begin{equation}\label{eq:rho}
  (\rho(B)Z)(u,v)=Z(Bu,v)+Z(u,Bv).
 \end{equation}
-This operator acts on wedges by applying the dual map \(B^*\) to
-one factor at a time and summing. Here \(B^*\xi=\xi\circ B\).
-On the top wedge only the diagonal terms survive, giving multiplication
-by \(\tr B\). Thus \(\rho(B)\) is skew for the pairing if \(\tr B=0\).
+On wedges this acts by applying \(B^*\xi=\xi\circ B\) to one factor
+at a time and summing. On the top wedge it acts by \(\tr B\), so
+\(\rho(B)\) is skew for the pairing whenever \(\tr B=0\).
 
-For a quotient basis \(u_i\) with dual \(\theta^i\), write
-\(B_{ai}=\theta^a(Bu_i)\). We can invert the action on trace-zero
-operators using the following expansion of \eqref{eq:rho}.
+The action determines \(B\). In a quotient basis \(u_i\) with dual
+\(\theta^i\), contraction of \eqref{eq:rho} recovers
+\(B_{ai}=\theta^a(Bu_i)\) by the identity
 \begin{equation}\label{eq:inverse}
  \sum_{b=1}^4
  \bigl(\rho(B)(\theta^a\wedge\theta^b)\bigr)(u_i,u_b)
  =2 B_{ai}+\delta_{ai}\tr B .
 \end{equation}
-Indeed the four terms sum respectively to \(4B_{ai}\), \(-B_{ai}\),
-\(\delta_{ai}\tr B\), and \(-B_{ai}\). Summing over \(a=i\) gives
-\(6\tr B\), so \(\rho\) is injective even on all endomorphisms.
-The trace-zero space has dimension \(4^2-1=15\). The skew operators on
-\(E_r\) also have dimension \(\binom{6}{2}=15\), since pairing their values
-with a second argument identifies them with alternating bilinear forms.
-There is therefore a unique \(B_r\) satisfying
+The four contributions are \(4B_{ai}\), \(-B_{ai}\),
+\(\delta_{ai}\tr B\), and \(-B_{ai}\). Summing over \(a=i\)
+gives \(6\tr B\), so \(\rho\) is injective even on all endomorphisms.
+The trace-zero space has dimension \(4^2-1=15\), and the skew
+operators on \(E_r\) have dimension \(\binom62=15\), by identification
+with alternating bilinear forms. There is consequently a unique
+\(B_r\) with
 \begin{equation}\label{eq:Br}
  \tr B_r=0,\qquad M_r=\rho(B_r).
 \end{equation}
-For \(D\in\cD\), the \(B_r\) just constructed are the quotient maps
-we will lift simultaneously.
 
 \subsection{Reconstruction from first derivatives}\label{sec:pencils}
 
-Alternating tensors have \(5\binom{5}{2}=50\) coefficients. The trace map
-to \(V^*\) is onto. Indeed, for \(\ell\in V^*\),
-\[
- S_\ell(r,y)=\ell(r)y-\ell(y)r
- \quad\text{has}\quad \tr (S_\ell)_r=4\ell(r).
-\]
-Thus \(\dim\cT=45\). For \(T\in\cT\) and \(r\ne0\), the identity
-\(T_r r=0\) gives an induced map \(C_r\) on \(W_r\). In a basis
-beginning with \(r\) the first column of \(T_r\) vanishes, so
-\(\tr C_r=\tr T_r=0\). By \eqref{eq:pr},
+The quotient operators have a direct interpretation for cubics of
+the form \(D_T\). If \(T\in\cT\) and \(r\ne0\), then \(T_r\) kills
+\(r\) and induces a trace-zero map \(C_r\) on \(W_r\).
+Substitution of \eqref{eq:pr} into \eqref{eq:DT} gives
 \begin{equation}\label{eq:restrict}
  D_T(Z)=p_r(Z)\rho(C_r)Z\qquad(Z\in E_r).
 \end{equation}
-Hence \(Z\wedge D_T(Z)=0\) by skewness, since every alternating form
-on \(V\) has a nonzero radical vector. At rank at most two \(R(Z)=0\),
-so \(D_T\in\cD\).
+Since every alternating form on \(V\) has a nonzero radical vector,
+skewness of \(\rho(C_r)\) gives \(Z\wedge D_T(Z)=0\) on all of
+\(\forms\). Vanishing at rank at most two follows from \(R(Z)=0\)
+there, so \(D_T\in\cD\). Cancellation of \(p_r\) and injectivity
+of \(\rho\) identify \(C_r\) with the operator \(B_r\) of \(D_T\).
+In particular \(D_T=0\) implies that \(T(r,y)\) belongs to \(kr\)
+and, by alternation, to \(ky\). It vanishes for independent arguments
+and hence for all arguments, proving injectivity.
 
-If \(D_T=0\), cancel the nonzero polynomial \(p_r\) for each fixed
-\(r\ne0\). Injectivity of \(\rho\) gives \(C_r=0\). Thus \(T(r,y)\)
-belongs to \(kr\) and, by alternation, to \(ky\) for nonzero \(r,y\).
-The intersection is zero for independent arguments, and alternation
-handles dependent ones. This proves injectivity. The same cancellation
-in \eqref{eq:division} and \eqref{eq:restrict} gives \(C_r=B_r\)
-whenever \(D=D_T\).
+Conversely, for a given \(D\in\cD\) the operator \(B_r\) prescribes
+the class of \(T(r,s)\) modulo \(kr\), while alternation prescribes
+its class modulo \(ks\) through \(-B_s\). To compare the two
+prescriptions we vary a rank-two form whose radical contains both
+\(r\) and \(s\).
 
-We derive \(\dim\cD\le45\) directly from \eqref{eq:division} and
-\eqref{eq:Br}. Fix a rank-two \(Z\), put \(K=\rad Z\), and split
-\(V=H\oplus K\). The form on the plane \(H\) is a volume form, so
-there is a volume form \(\nu\) on \(K\), extended to vanish on \(H\),
-with \(\Omega=Z\wedge\nu\). For \(r\in K\) put \(Y_r=\iota_r\nu\).
-Then \(Y_r\) kills \(r\) and
+For such a form \(Z\) with \(K=\rad Z\), the restriction to a
+complement \(H\) of \(K\) is a volume form on the plane \(H\).
+We may therefore write
+\(\Omega=Z\wedge\nu\), where \(\nu\) is a volume form on \(K\)
+extended to vanish on \(H\). The variation \(Y_r=\iota_r\nu\)
+depends linearly on \(r\in K\) and satisfies
 \[
  Z\wedge Y_r=\iota_r\Omega,\qquad
  Y_r\wedge Y_r=0,\qquad Z\wedge Z=0.
 \]
-The first sign is positive because \(Z\) has degree two in the exterior
-algebra. The second equality uses \(\dim K=3\). For \(r\ne0\) the pencil
-\(Z+tY_r\) in \(E_r\) has \(p_r(Z+tY_r)=t\). Taking the linear coefficient
-of \(t\) in \eqref{eq:division} yields
+The sign in the first identity is positive since \(Z\) has even
+degree, and the second uses \(\dim K=3\). For \(r\ne0\) the pencil
+\(Z+tY_r\) lies in \(E_r\) and has \(p_r(Z+tY_r)=t\). The coefficient
+of \(t\) in \eqref{eq:division} is therefore
 \[
  M_r Z=dD_Z(Y_r).
 \]
-Thus \(r\mapsto M_r Z\), extended by zero at \(r=0\), is linear on \(K\).
-Polarizing \(\iota_r M_r Z=0\) there gives
+In particular \(r\mapsto M_r Z\), extended by zero at \(r=0\), is
+linear on \(K\). Polarizing \(\iota_r M_r Z=0\) there gives
 \(\iota_s M_r Z+\iota_r M_s Z=0\).
 
-For independent \(r,s\) in \(V\), choose representatives \(b_r(s)\)
-and \(b_s(r)\) in \(V\) of \(B_r(\bar s)\) and \(B_s(\bar r)\) in
-their respective quotients. We claim that
+For independent \(r,s\in V\) let \(b_r(s),b_s(r)\) represent
+\(B_r(\bar s),B_s(\bar r)\) in the respective quotients. The
+compatibility we need is
 \begin{equation}\label{eq:compat}
  b_r(s)+b_s(r)\in\operatorname{span}\{r,s\}.
 \end{equation}
-Pull back any nonzero alternating form \(Z\) on
-\(V/\operatorname{span}\{r,s\}\). It has rank two because this quotient
-has dimension three. The polarized equation and \eqref{eq:rho} give
-\(Z(b_r(s)+b_s(r),-)=0\). On the quotient the common radical of all
-alternating forms is zero, since any nonzero vector pairs nontrivially with some
-independent vector for a suitable form. This proves \eqref{eq:compat}.
+Every nonzero alternating form on the three-dimensional quotient
+\(V/\operatorname{span}\{r,s\}\) pulls back to a form \(Z\) of rank
+two. The polarized identity and \eqref{eq:rho} imply
+\(Z(b_r(s)+b_s(r),-)=0\) for every such \(Z\). Their common radical
+on the quotient is zero, proving \eqref{eq:compat}.
 
-The linear map \(D\mapsto (B_{e_i})_{i=1}^5\) is injective. Suppose its
-five values are zero. By \eqref{eq:compat}, \(B_r\) preserves every
+In fact the five operators \(B_{e_i}\) determine \(D\). If they
+all vanish, \eqref{eq:compat} says that \(B_r\) preserves every
 nonzero projected coordinate line in \(W_r\). When all \(r_i\ne0\),
-the first four projected vectors form a basis, and the fifth is a
-combination of them with every coefficient nonzero. A diagonal operator
-preserving this fifth line is scalar. Its trace is zero, so \(B_r=0\).
-It follows that \(D(Z)=0\) wherever all coordinates of \(R(Z)\) are
-nonzero, by taking \(r=R(Z)\). Their product is a nonzero polynomial by
-\eqref{eq:pf}. Thus \(D=0\).
+the first four projected vectors form a basis and the fifth is
+a combination of them with every coefficient nonzero. A diagonal
+operator preserving the fifth line is scalar, hence zero by its
+trace. For \(r=R(Z)\) this gives \(D(Z)=0\) wherever all coordinates
+of \(R(Z)\) are nonzero. Their product is a nonzero polynomial by
+\eqref{eq:pf}, so \(D=0\).
 
-The five trace-zero endomorphisms have \(5\cdot15=75\) free entries.
-Using the remaining coordinate vectors in each quotient,
-\eqref{eq:compat} imposes
+It therefore suffices to realize just these five operators. For
+\(i\ne j\) they prescribe two affine lines for \(T(e_i,e_j)\),
 \[
- (B_{e_i})_{kj}+(B_{e_j})_{ki}=0
- \qquad (i<j,\ k\notin\{i,j\}).
+ \begin{aligned}
+ T(e_i,e_j)&\equiv b_{e_i}(e_j)  &&\pmod{ke_i},\\
+ T(e_i,e_j)&\equiv -b_{e_j}(e_i) &&\pmod{ke_j}.
+ \end{aligned}
 \]
-These \(\binom{5}{2}\cdot3=30\) equations are independent. Each involves two
-off-diagonal entries used by no other equation or trace. Consequently
-\(\dim\cD\le75-30=45\), and the injection from \(\cT\) proves
-the isomorphism of Proposition~\ref{prop:lift}.
+The lines meet by \eqref{eq:compat}, and their directions intersect
+trivially, so the solution is unique. Interchanging \(i,j\)
+negates the solution, and with zero diagonal these values extend
+bilinearly to an alternating tensor. Since \(T_{e_i}\) kills \(e_i\)
+and induces \(B_{e_i}\), we have \(\tr T_{e_i}=\tr B_{e_i}=0\) for
+each \(i\), whence \(T\in\cT\) by linearity. By \eqref{eq:restrict}
+all five operators of \(D-D_T\) vanish, proving surjectivity.
 
-\subsection{An explicit inverse by contraction}\label{sec:charts}
-
-One can also recover \(T\) directly from \(D\) without the dimension
-count. This gives a second proof of surjectivity.
-Fix \(D\in\cD\). For \(t\ne0\) the quotients for \(r\) and \(tr\)
-are canonically the same. Since \(\omega_{tr}=t\omega_r\), uniqueness
-in \eqref{eq:division} and \eqref{eq:Br} gives
+The isomorphism reduces the dimension count to the trace map
+\(T\mapsto(r\mapsto\tr T_r)\) on all alternating tensors.
+This map is onto \(V^*\), since for \(\ell\in V^*\) the tensor
 \[
- p_{tr}=t^{-1}p_r,\qquad M_{tr}=t M_r,\qquad B_{tr}=t B_r .
+ S_\ell(r,y)=\ell(r)y-\ell(y)r
+ \quad\text{satisfies}\quad \tr(S_\ell)_r=4\ell(r).
 \]
-For fixed \(y\in V\), let
-\[
- s_y(r)=r\wedge b,\qquad b\bmod kr=B_r(y\bmod kr).
-\]
-Changing \(b\) by a multiple of \(r\) does not change this bivector.
-It is linear in \(y\) and scales quadratically in \(r\). We first show
-that its coefficients are polynomial in \(r\).
+Hence \(\dim\cD=\dim\cT=5\binom52-5=45\).
 
-\paragraph{The local formulas.}
-On each of the five charts \(r_i\ne0\), take as quotient basis the
-classes of the \(e_j\) with \(j\ne i\), in increasing order. Write
-\(Y\) for the six entries of \(Z\) on their span. For \(j\ne i\) we have
-\begin{equation}\label{eq:chart}
- z_{ij}=-\frac{\sum_{k\ne i}r_k z_{kj}}{r_i},\qquad
- \bar y_j=y_j-\frac{r_j y_i}{r_i},\qquad
- p_r(Z)=\frac{\Pf(Y)}{(-1)^{i-1}r_i}.
-\end{equation}
-Here \(\bar y\) represents the class of \(y\), and \(\Pf(Y)\) is the
-ordered four-index polynomial in parentheses in \eqref{eq:pf}. The
-first formula imposes \(Z(r,e_j)=0\) for \(j\ne i\), and \(Z(r,r)=0\)
-then gives the omitted equation. The last formula evaluates \(\omega_r\)
-on the chosen complement.
-
-Substituting in \(D\) gives coefficients in the localization
-\(k[r_1,\ldots,r_5,1/r_i]\). By \eqref{eq:division}, each complementary
-output component multiplied by \((-1)^{i-1}r_i\) is \(\Pf(Y)\) times
-a linear form in \(Y\). There is a constant rule for reading off that
-linear form. For a pair \(a\) of indices and its complementary pair \(b\)
-in this four-element set, the coefficient of \(Y_a^2Y_b\) in the product
-is the coefficient of \(Y_a\) in the linear form times the sign of
-\(Y_aY_b\) in \(\Pf(Y)\). Thus the entries of \(M_r\) lie in the same
-localization even when the restriction vanishes. Formula
-\eqref{eq:inverse} recovers \(B_r\) by a constant linear operation.
-Applying it to \(\bar y\) and lifting in the chosen complement proves
-the localization claim for \(s_y\).
-
-On overlaps the answers agree by uniqueness and independence of the
-representative. Clearing denominators makes this equality a polynomial
-identity, so the expressions give a common rational function in each
-coordinate. Inside the Laurent polynomial ring,
-\[
- \bigcap_{i=1}^5 k[r_1,\ldots,r_5,1/r_i]=k[r_1,\ldots,r_5].
-\]
-Indeed a Laurent expansion is unique, and on the \(i\)-th chart a
-negative exponent is possible only for \(r_i\). The intersection
-therefore allows none. The charts cover every nonzero \(r\). Scaling
-now makes \(s_y\) a homogeneous quadratic polynomial in \(r\), still
-linear in \(y\).
-
-\paragraph{Contraction and alternation.}
-On polynomial multivectors put
-\(\delta=\sum_{i=1}^5\iota_{\eps^i}\partial/\partial r_i\), where
-insertion of a covector into a multivector uses the exterior sign rule.
-For a \(p\)-vector \(S\) with homogeneous coefficients of degree \(d\),
+\paragraph{An inverse by contraction.}
+The reconstruction also gives an intrinsic formula. For fixed \(y\),
+the bivector \(s_y(r)=r\wedge b_r(y)\) is independent of the lift
+of \(B_r(\bar y)\). By the isomorphism just proved,
+\(s_y(r)=r\wedge T(r,y)\), a polynomial extending to \(r=0\).
+On polynomial multivectors let
+\(\delta=\sum_i\iota_{\eps^i}\partial/\partial r_i\).
+For a \(p\)-vector \(S\) homogeneous of degree \(d\) in \(r\),
 \begin{equation}\label{eq:euler}
  \delta(r\wedge S)=(5-p+d)S-r\wedge\delta S .
 \end{equation}
-Differentiating \(r\) contributes
-\(\sum_i(S-e_i\wedge\iota_{\eps^i}S)=(5-p)S\), since on a basis wedge
-the subtracted terms count its \(p\) factors. Differentiating \(S\)
-contributes \(\sum_i r_i\partial_i S-r\wedge\delta S\). The sum is
-\(dS\) by counting the factors in each monomial. Now \(r\wedge s_y=0\)
-and \(p=d=2\). Holding \(y\) fixed, we obtain
+In the product rule the terms from differentiating \(r\) sum to
+\(5S-\sum_i e_i\wedge\iota_{\eps^i}S=(5-p)S\), while those from
+differentiating \(S\) give \(dS-r\wedge\delta S\) by Euler's formula.
+For \(S(r)=T(r,y)=-T_y r\) the divergence is \(-\tr T_y=0\), so
+\eqref{eq:euler} with \(p=d=1\) gives the inverse formula
 \[
- A(r,y)=\tfrac15(\delta s_y)(r),\qquad r\wedge A(r,y)=s_y(r).
+ T(r,y)=\tfrac15(\delta s_y)(r).
 \]
-Thus \(A\) is bilinear and lifts the given quotient action, because the
-kernel of \(r\wedge(-)\) on \(V\) is \(kr\) when \(r\ne0\).
-
-We use the following observation. If a polynomial vector
-\(H(r)\) lies in \(kr\) whenever \(r\ne0\), then \(H(r)=h(r)r\) for
-a scalar polynomial \(h\). Each component \(H_i\) vanishes on the
-hyperplane \(r_i=0\) and is divisible by \(r_i\). The quotients coincide
-on overlaps and hence identically. This argument allows additional
-parameters. It lowers the homogeneous degree in \(r\) by one and
-preserves the degrees in those parameters.
-
-Since \(A(r,r)\) represents \(B_r(0)\), we get \(A(r,r)=\lambda(r)r\)
-for a linear functional \(\lambda\). Put
-\[
- T(r,y)=A(r,y)-\lambda(y)r .
-\]
-This bilinear map vanishes on the diagonal, so polarization gives
-alternation. Its quotient map is still \(B_r\), and the first-column
-argument gives \(\tr T_r=\tr B_r=0\) for \(r\ne0\), while \(T_0=0\).
-Equations \eqref{eq:division} and \eqref{eq:restrict} give
-\(D_T=D\) on every \(E_r\). These subspaces cover \(\forms\), completing
-the reconstruction.
 
 \subsection{The square identity and the fixed line}\label{sec:line}
+
+The Pl\"ucker relation \(D(Z)\wedge D(Z)=0\) says that each nonzero
+value is decomposable. On a four-dimensional quotient this condition
+makes the image of \(M_r\) totally isotropic for the wedge pairing.
+We first translate that restriction into a statement about \(B_r\).
 
 \begin{lemma}\label{lem:nonlinear}
 If \(D\in\cD\) also satisfies \(D(Z)\wedge D(Z)=0\) for every \(Z\),
@@ -1510,99 +1734,91 @@ then for every nonzero \(r\)
 \end{equation}
 \end{lemma}
 \begin{proof}
-Cancel \(p_r^2\) in the square identity on \(E_r\) to obtain
-\(\pair{M_r Z}{M_r Z}=0\) for every \(Z\). Polarization and skewness
-give
+On \(E_r\), cancellation of \(p_r^2\) in the square identity gives
+\(\pair{M_r Z}{M_r Z}=0\) for every \(Z\). By polarization and
+skewness,
 \[
- 0=\pair{M_r X}{M_r Y}=-\pair{X}{M_r^2Y}.
+ 0=\pair{M_r X}{M_r Y}=-\pair{X}{M_r^2Y},
 \]
-Nondegeneracy implies \(M_r^2=0\).
+so nondegeneracy gives \(M_r^2=0\).
 
-Put \(N=B_r^*\). We may extend scalars to an algebraic closure to
-triangularize \(N\), since the vanishing of entries and minors descends
-to \(k\). Successively choose an eigenvector and pass to the quotient.
-In the induced ordered wedge basis, \(M_r\) is triangular with the six
-diagonal entries \(\lambda_i+\lambda_j\), \(i<j\), where \(\lambda_i\)
-are the diagonal entries of \(N\). Each sum has square zero, so it
-vanishes. Using three distinct indices gives \(2\lambda_i=0\) for
-each \(i\). Thus \(N\) is nilpotent.
+To recover the restriction on \(J=B_r^*\), we may triangularize
+\(J\) over an algebraic closure, since vanishing of entries and
+minors descends to \(k\). If the diagonal entries of \(J\) are
+\(\lambda_i\), the induced triangular matrix of \(M_r\) on wedges
+has diagonal entries \(\lambda_i+\lambda_j\) for \(i<j\).
+All six sums vanish. Combining the three sums for any three distinct
+indices gives \(2\lambda_i=0\), so \(J\) is nilpotent.
 
-If \(N^2\ne0\), take the last three nonzero vectors in a chain, with
-\(Nc=b,\ Nb=a,\ Na=0\). Applying \(N^2\) and then \(N\) to a putative
-relation gives their independence. But
+If \(J^2\ne0\), a chain ends in three independent vectors with
+\(Jc=b,\ Jb=a,\ Ja=0\). But then
 \[
  M_r(b\wedge c)=a\wedge c,\qquad M_r^2(b\wedge c)=a\wedge b\ne0 .
 \]
-Hence \(N^2=0\). The derivation rule gives
+Hence \(J^2=0\), and the derivation rule yields
 \[
  0=M_r^2(\xi\wedge\eta)
-   =N^2\xi\wedge\eta+2N\xi\wedge N\eta+\xi\wedge N^2\eta
-   =2N\xi\wedge N\eta .
+ =J^2\xi\wedge\eta+2J\xi\wedge J\eta+\xi\wedge J^2\eta
+ =2J\xi\wedge J\eta .
 \]
-Every two images of \(N\) are dependent. Transposition preserves rank
-and commutes with squaring, giving \eqref{eq:rank}.
+Since any two images of \(J\) are dependent, \(J\) has rank at most
+one. Both this bound and the square-zero identity pass to \(B_r\)
+by transposition, proving \eqref{eq:rank}.
 \end{proof}
 
-\paragraph{Proof of the classification.}
-Suppose \(D_T\ne0\) satisfies the square identity. For \(r\ne0\)
-the projection \(\im T_r\to W_r\) is injective. Otherwise we could
-choose \(y\) with \(T(r,y)=r\). Then \(r,y\) are independent and
-\(B_y\) sends the nonzero class of \(r\) to its negative, contradicting
-\(B_y^2=0\). Hence \(\rank T_r=\rank B_r\le1\), and \(T_r^2=0\)
-since \(\im T_r^2\subset kr\cap\im T_r=0\).
+For \(D_T\ne0\) satisfying the square identity, the quotient bound
+lifts to \(T_r\) itself. In fact \(\im T_r\) meets \(kr\) trivially
+for \(r\ne0\). Otherwise \(T(r,y)=r\) for some \(y\) independent of
+\(r\), and \(B_y\) would send the nonzero class of \(r\) to its
+negative, contrary to Lemma~\ref{lem:nonlinear}. It follows that
+\(\rank T_r=\rank B_r\le1\) and \(T_r^2=0\), since
+\(\im T_r^2\subset kr\cap\im T_r\).
 
-Choose \(a,b\) with \(v=T(a,b)\ne0\). Both \(T_a\) and \(T_b\) have
-image \(kv\). If \(T_x\) had a different nonzero image line, alternation
-would put \(T(x,a)\) and \(T(x,b)\) in the zero intersection of the two
-lines. Then \(T_{x+a}b=v\), so \(\im T_{x+a}=kv\).
-The difference \(T_x=T_{x+a}-T_a\) also takes values in \(kv\), a
-contradiction. Thus, applying a functional with value one at \(v\),
-we obtain an alternating scalar form \(\beta\) with
-\(T(r,y)=\beta(r,y)v\). The trace of \(T_r\) is \(\beta(r,v)\),
-so \eqref{eq:DT} gives \eqref{eq:line}. Conversely a tensor of this
-form gives a wedge of two covectors, proving the square identity.
-This finishes Proposition~\ref{prop:lift}. \hfill\(\square\)
+Alternation forces all the nonzero image lines to coincide. For
+\(v=T(a,b)\ne0\), both \(T_a\) and \(T_b\) have image \(kv\).
+If \(T_x\) had a different nonzero image line, \(T(x,a)\) and
+\(T(x,b)\) would belong to the intersection of the two lines and
+hence vanish. Then \(T_{x+a}b=v\), so \(\im T_{x+a}=kv\), and the
+difference \(T_x=T_{x+a}-T_a\) would also take values in \(kv\).
 
+We therefore have \(T(r,y)=\beta(r,y)v\) for an alternating scalar
+form \(\beta\), obtained by applying a functional with value one at
+\(v\). The trace of \(T_r\) is \(\beta(r,v)=0\), and substitution
+in \eqref{eq:DT} gives \eqref{eq:line}. Conversely, for any
+\(T\in\cT\) with one-dimensional image the same trace calculation
+gives \(\beta(v,-)=0\), and the wedge in \eqref{eq:line} has square
+zero. This proves Proposition~\ref{prop:lift}.\hfill\(\square\)
+
+In particular \(v\) belongs to the kernel of \(D_T(Z)\) for every \(Z\).
 Conversely, if \(D\in\cD\) has a fixed nonzero kernel vector \(v\),
-then generically \(R(Z)\) is a second, independent kernel vector by
-\eqref{eq:division} and \(M_r(E_r)\subset E_r\). Indeed the radical
-of a rank-four form can be any line. Thus the alternating form \(D(Z)\)
-has rank at most two, and its square vanishes identically.
+then \eqref{eq:division} and \(M_r(E_r)\subset E_r\) put \(R(Z)\)
+in the kernel as well. Generically \(R(Z)\) is independent of \(v\),
+since the radical of a rank-four form can be any line. The two
+kernel vectors leave at most three dimensions for the rank, which
+is even. Hence \(D(Z)\) has rank at most two generically and its
+square vanishes identically.
 
 \paragraph{Application to the triple.}
-If \eqref{eq:volume} is nonzero somewhere, \eqref{eq:line} puts \(v\)
-in \(H(Z)\) wherever \(D(Z)\ne0\). Isotropy gives \(Z(v,F_i(Z))=0\)
-on this open set and hence everywhere. In \eqref{eq:split} this says
-\(\eta(P_{F_i}\eta)+\eta(Q_{F_i}\zeta)=0\). First set \(\zeta=0\),
-then vary \(\zeta\), obtaining skew \(P_{F_i}\) and \(Q_{F_i}=0\).
-Thus \(\zeta(P_{F_i}\eta,P_{F_j}\eta)=0\) for arbitrary \(\zeta\)
-at fixed \(\eta\). The projected vectors span at most a line, so the
-original triple spans at most a plane, a contradiction.
+If the cubic \eqref{eq:volume} is nonzero somewhere, its fixed
+kernel vector \(v\) lies in \(H(Z)\) wherever \(D(Z)\ne0\).
+Isotropy gives \(Z(v,F_i(Z))=0\) on this open set and hence everywhere.
+In \eqref{eq:split} this means
+\(\eta(P_{F_i}\eta)+\eta(Q_{F_i}\zeta)=0\). Separating the terms
+independent of \(\zeta\) from the linear terms shows that \(P_{F_i}\)
+is skew and \(Q_{F_i}=0\). For fixed \(\eta\) we are left with
+\(\zeta(P_{F_i}\eta,P_{F_j}\eta)=0\) for arbitrary \(\zeta\).
+The projected vectors span at most a line, so the original triple
+spans at most a plane, a contradiction.
 
-\paragraph{Why the square identity matters.}
-For example, take \(T(e_5,e_1)=e_1\) and \(T(e_5,e_2)=-e_2\), with
-the remaining values given by alternation or zero. All traces vanish.
-At \(Z=\eps^{13}+\eps^{24}\) one has \(R(Z)=-e_5\) and
-\(D_T(Z)=-\eps^{13}+\eps^{24}\). Its exterior square is
-\(2\eps^1\wedge\eps^2\wedge\eps^3\wedge\eps^4\).
-This member of \(\cD\) cannot arise from \eqref{eq:volume}.
+\subsection{An independent coefficient calculation}\label{sec:check}
 
-\subsection{Exact coefficient check}\label{sec:check}
-
-The coefficient calculation below checks the linear isomorphism
-independently of the two constructions. Write a
-general cubic two-form as
-\[
- \sum_{i<j}\ \sum_{|m|=3} d_{ij,m} z^m\eps^{ij}.
-\]
-There are \(\binom{12}{3}=220\) monomials in ten variables and
-\(2200\) scalar unknowns. To impose the first condition in
-\eqref{eq:linear}, substitute \(z_{ij}=u_i v_j-u_j v_i\) with all ten
-covector entries indeterminate. This parametrizes the whole rank-at-most-two
-locus by the paired normal form. Equate every coefficient separately in
-each output component. For the second condition, record the coefficient
-of each degree-four monomial in each of the five four-form components
-of \(Z\wedge D(Z)\). The successive ranks over \(\mathbb Q\) are
+The two linear conditions in \eqref{eq:linear} give a direct check on
+the dimension of \(\cD\). A cubic two-form has ten components with
+\(\binom{12}{3}=220\) monomials each, hence \(2200\) unknowns.
+Substitution of \(z_{ij}=u_i v_j-u_j v_i\) parametrizes the full
+rank-at-most-two locus. Comparing coefficients first in \(u,v\)
+and then in the five components of the quartic \(Z\wedge D(Z)\)
+gives the following ranks over \(\mathbb Q\).
 \[
  \begin{array}{lrr}
  \hline
@@ -1613,57 +1829,51 @@ of \(Z\wedge D(Z)\). The successive ranks over \(\mathbb Q\) are
  \hline
  \end{array}
 \]
-For a hand check of the first rank, put
-\(\Delta_{ij}=u_i v_j-u_j v_i\). A product of three minors can be
-straightened until both rows of its three index columns are weakly
-increasing. Indeed, order the columns by their upper entries, breaking
-ties by their lower entries. An inversion gives \(a<b<c<d\) and
+The first rank can also be read off by straightening products of
+three minors \(\Delta_{ij}=u_iv_j-u_jv_i\). For \(a<b<c<d\),
 \[
  \Delta_{ad}\Delta_{bc}
  =\Delta_{ac}\Delta_{bd}-\Delta_{ab}\Delta_{cd}.
 \]
-Both terms decrease the sum of the squared differences within columns.
-The resulting ordered products have distinct leading monomials for
-lexicographic order \(u_1>\cdots>u_5>v_1>\cdots>v_5\), since the
-leading term \(u_i v_j\) records the two rows. For middle column
-\((j,t)\), the number of possible left columns is
-\(\sum_{i=1}^j(t-i)\), and the number of right columns is
-\(\sum_{h=t}^5(h-j)\). Summing their product over \(j<t\) gives
-\(65+64+36+10=175\). Thus the first rank is \(10\cdot175\), and
-the second increment is \(450-45\) by Proposition~\ref{prop:lift}.
+With the columns ordered by their top indices, each inversion in
+the bottom row is of the form on the left, after ordering ties.
+Each replacement lowers the sum of squared index differences. The
+products with both rows weakly increasing have distinct leading
+monomials in lexicographic order \(u_1>\cdots>u_5>v_1>\cdots>v_5\),
+since the leading terms \(u_i v_j\) record both sorted rows.
+Counting by the middle column \((j,t)\) gives
+\[
+ \sum_{1\le j<t\le5}
+ \Bigl(\sum_{i=1}^j(t-i)\Bigr)
+ \Bigl(\sum_{h=t}^5(h-j)\Bigr)=175
+\]
+independent restrictions per component.
 
-The accompanying \texttt{verify.py} uses integer elimination. If two
-leading entries are \(a,b\), it replaces the new row \(U\) by
-\((bU-aP)/\gcd(a,b)\) using the pivot \(P\) with leading entry \(b\).
-Removing common integer factors preserves the rational span. As a
-second calculation, restricting scalar cubics to
-\(u=(1,0,a,b,c)\), \(v=(0,1,d,e,f)\) gives rank \(175\). The program
-checks the resulting \(45\) scalar kernel vectors on the full cone and
-uses them in all ten output positions. The wedge map on these \(450\)
-columns again has rank \(405\). Rational ranks persist over \(k\)
-because minors lie in the prime field.
-
-On the tensor side, write \(\tau(T)(r)=\tr T_r\). Applying
-\(T\mapsto 4T-S_{\tau(T)}\) to the \(50\) elementary tensors spans
-\(\cT\), since the map is multiplication by four there and has
-trace-zero image. The resulting cubic columns have rank \(45\) and
-satisfy every coefficient equation above. Thus the calculation checks
-the linear isomorphism without imposing the square identity.
-
-% Set link text in black on the cross-reference pass.
-\makeatletter
-\immediate\write\@auxout{\string\AddToHook{begindocument/end}{\string\hypersetup{allcolors=black}}}
-\makeatother
+The companion program \texttt{verify.py} computes both ranks by
+integer elimination on the full system. Independently, it constructs
+a basis of the scalar kernel on the chart \(u=(1,0,a,b,c)\),
+\(v=(0,1,d,e,f)\) and checks all \(45\) basis elements on the full
+cone. The wedge map on the resulting \(450\) columns again has rank
+\(405\). On the tensor side, with
+\(\tau(T)(r)=\tr T_r\), the map \(T\mapsto4T-S_{\tau(T)}\)
+takes the elementary tensors to a spanning set of \(\cT\), since
+its image has trace zero and it acts on \(\cT\) by multiplication
+by four. The corresponding cubic columns satisfy the linear
+equations and have rank \(45\). These rational ranks persist over
+\(k\) by the minor criterion. The square identity is a separate
+nonlinear condition.
 
 \section*{Formalization}
 The \href{https://doi.org/10.5281/zenodo.25791364}{archived Lean~4 development}
-proves the twelve numbered results and the bound for families commuting
-with a fixed nonzero linear function, including sharpness in degree three.
-The file \texttt{SCOPE.md} identifies seven passages where the formal
-proof takes a different route. In particular, it uses mixed variations
-on the central hyperplane for Theorem~\ref{thm:quot} and first variations
-to reconstruct the tensor in Proposition~\ref{prop:lift}.
-The finite checks in \texttt{verify.py} are separate from the Lean proofs.
+proves Theorems~\ref{thm:main}, \ref{thm:bi} and~\ref{thm:quot},
+all three propositions and all six lemmas. It also proves the bound
+in Section~\ref{sec:attain} for families commuting with a fixed
+\(x(v)\), \(v\ne0\), and its sharpness in degree three.
+The archive's statement index lists the corresponding declarations.
+For Theorem~\ref{thm:quot} the formal proof uses mixed variations on
+the central hyperplane in place of factorization on restricted simple forms.
+The rational coefficient calculations and finite examples checked
+by \texttt{verify.py} are separate from the Lean proofs.
 
 \section*{Author contributions and AI disclosure}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean~4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, Lean~4 formalization, and manuscript drafting.

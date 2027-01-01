@@ -1,16 +1,15 @@
-# Refutation of the Quadratic-Degree Bound for Complete Poisson-Commutative Subalgebras of Solvable Lie Algebras
+# Two-step nilpotent counterexamples to Milovanov's conjecture on quadratic Poisson-commutative families
 
 Qian Peng and Peiwei Wu  
-December 30, 2026 · [Zenodo concept](https://doi.org/10.5281/zenodo.25791364) · [Original five-generator preprint, v1.0.0](https://doi.org/10.5281/zenodo.25791365)  
+December 30, 2026 · [Zenodo archive](https://doi.org/10.5281/zenodo.25791364)
+
 Corresponding author [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)
 
-The [paper](main.pdf) determines the quadratic maximum on every $L_n$, gives a 14-dimensional counterexample and treats a second bracket. The appendix retains the five-generator proof by exterior algebra.
+The [paper](main.pdf) shows that on the free two-step nilpotent Lie algebra with $n\ge3$ generators the maximum transcendence degree of a quadratic Poisson-commutative family is $\binom n2+2$. For $n\ge5$ this falls short of completeness. A fourteen-dimensional central quotient gives another counterexample. The paper also gives degree bounds for two brackets and a second proof for five generators using cubic two-forms. [LaTeX source](main.tex)
 
 ## Formalization
 
-The mathematical results in [the source](main.tex) are unchanged from v1.0.1 to v1.0.2. The companion archive is `quadratic-poisson-lean4-e2e-v102.tar.gz` at the [Zenodo concept](https://doi.org/10.5281/zenodo.25791364).
-
-The Lean 4 development proves the twelve numbered results and the bound for families commuting with a fixed nonzero linear function, including sharpness in degree three. In seven passages the formal proofs take different routes, including mixed variations in Theorem 10 and first variations in Proposition 11. The archive's `SCOPE.md` maps the statements to their Lean declarations and identifies these passages. The finite checks in [verify.py](verify.py) run outside Lean.
+The [archived Lean 4 development](https://doi.org/10.5281/zenodo.25791364) proves Theorems 1, 2 and 10, all three propositions and all six lemmas. It also proves the bound in Section 3 for families commuting with a fixed $x(v)$, $v\ne0$, and its sharpness in degree three. The statement index in `SCOPE.md` identifies the corresponding Lean declarations. Its line numbers refer to the archived manuscript. In Theorem 10 the formal proof uses mixed variations on the central hyperplane in place of factorization on restricted simple forms. The finite calculations in [verify.py](verify.py) are separate from the Lean proofs.
 
 ## The quadratic obstruction
 
@@ -64,7 +63,7 @@ $$
 
 For $A=0$ the maximum length is $m_d(L_n)$. The least generating degree for completeness with both brackets is $b$ if $n\le6$, if $A$ has rank at least four, or if $n$ is odd and $A$ is nonzero. For even $n$ and rank two it equals the single-bracket minimum on $L_{n-1}$.
 
-Sections 1–3 reduce quadratics to linear maps on alternating forms, use their restrictions to forms of rank two, and give the constructions. Sections 4–5 prove the degree estimates for two brackets. Section 6 identifies the Poisson centralizers for regular frozen arguments at the degree bound. Appendix A classifies the cubic two-forms arising from the linear and exterior-square conditions in dimension five.
+Sections 1–3 reduce quadratics to linear maps on alternating forms, use first variations at rank-two forms to bound the span of their values, and give the constructions. Sections 4–5 prove the degree estimates for two brackets. Section 6 identifies the Poisson centralizers for regular frozen arguments at the degree bound. Appendix A classifies the cubic two-forms arising from the linear and exterior-square conditions in dimension five.
 
 ## Reproducing the checks
 
